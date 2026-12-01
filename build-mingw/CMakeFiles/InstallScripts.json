@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/build-mingw/cmake_install.cmake",
+		"C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/build-mingw/core/cmake_install.cmake",
+		"C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/build-mingw/service/cmake_install.cmake",
+		"C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/build-mingw/app/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

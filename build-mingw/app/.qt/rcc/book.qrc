@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="prayer-book.txt">C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/resources/prayer-book.txt</file>
+    <file alias="logo.png">C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/resources/logo.png</file>
+  </qresource>
+</RCC>
+

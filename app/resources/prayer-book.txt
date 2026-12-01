@@ -1,0 +1,908 @@
+nood-text 1
+title: Prayer Book
+author: Written for Nood
+work: Prayers for morning and evening, through the day, in temptation, and for others
+translator: The common prayers in the words of Isabel F. Hapgood's Service Book (1906); the psalms in Sir Lancelot Brenton's Septuagint (1851).
+source: Written for Nood in 2026, in the language of the traditional English prayer books.
+license: Written for Nood.
+morning-short: rising, seraphim, offering, guard-the-eyes, dismissal
+morning-standard: rising, beginning, morning-hymns, come-let-us-worship, psalm-of-the-day, creed, clean-heart, offering, guard-the-eyes, to-the-theotokos-morning, commemoration-of-the-day, dismissal
+morning-full: rising, beginning, morning-hymns, to-the-trinity, come-let-us-worship, psalm-of-the-day, psalm-50, creed, clean-heart, thanks-for-the-night, offering, guard-the-eyes, against-the-passions, to-christ-morning, to-the-spirit, to-the-theotokos-morning, to-the-angel-morning, to-the-saint, commemoration-of-the-day, hail-theotokos, for-the-living, for-the-departed, dismissal
+morning-choices: rising, seraphim, beginning, morning-hymns, to-the-trinity, come-let-us-worship, psalm-of-the-day, psalm-50, creed, clean-heart, thanks-for-the-night, offering, guard-the-eyes, against-the-passions, to-christ-morning, to-the-spirit, to-the-theotokos-morning, to-the-angel-morning, to-the-saint, commemoration-of-the-day, hail-theotokos, for-the-living, for-the-departed, jesus-prayer, dismissal
+evening-short: seraphim, evening-purity, before-the-cross, lying-down
+evening-standard: beginning, evening-hymns, psalm-of-the-day, thanks-for-the-day, examination, evening-purity, to-the-theotokos-evening, to-the-angel-evening, dismissal, before-the-cross, lying-down
+evening-full: beginning, evening-hymns, psalm-of-the-day, thanks-for-the-day, examination, confession, to-the-spirit-evening, evening-purity, night-watches, to-christ-evening, to-the-theotokos-evening, to-the-angel-evening, champion, dismissal, before-the-cross, lying-down
+evening-choices: seraphim, beginning, evening-hymns, psalm-of-the-day, thanks-for-the-day, examination, confession, to-the-spirit-evening, evening-purity, night-watches, to-christ-evening, to-the-theotokos-evening, to-the-angel-evening, champion, jesus-prayer, dismissal, before-the-cross, lying-down
+---
+# Morning Prayers {morning}
+> Said on rising, before the work of the day. Stand before an icon if you have one, and do not hurry. When the time is short, the Rule of St. Seraphim may be said in their place.
+
+# On Rising {rising}
+> On waking, before any other work, call to mind that God is present and sees all. Make the sign of the Cross, and say:
+
+In the Name of the Father, and of the Son, and of the Holy Spirit. Amen.
+
+> Then stand a moment in silence, until the mind is gathered.
+
+# The Rule of St. Seraphim {seraphim}
+> St. Seraphim of Sarov gave this short rule to those who cannot keep a longer one. Say it on rising and before sleep, and through the day keep the Jesus Prayer.
+
+Our Father, Who art in heaven, hallowed be Thy Name; Thy kingdom come; Thy will be done, on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from the evil one.
+
+> Three times.
+
+Hail, O Virgin Theotokos, Mary full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, for thou hast borne the Saviour of our souls.
+
+> Three times.
+
+I believe in one God, the Father Almighty, Maker of heaven and earth, and of all things visible and invisible. And in one Lord Jesus Christ, the only-begotten Son of God, begotten of His Father before all worlds; Light of Light, very God of very God; begotten, not made; being of one essence with the Father; by Whom all things were made; Who for us men and for our salvation came down from heaven, and was incarnate by the Holy Spirit of the Virgin Mary, and was made man; and was crucified also for us under Pontius Pilate, and suffered, and was buried; and the third day He rose again, according to the Scriptures; and ascended into heaven, and sitteth on the right hand of the Father; and He shall come again with glory to judge both the quick and the dead; Whose kingdom shall have no end. And in the Holy Spirit, the Lord and Giver of life, Who proceedeth from the Father; Who with the Father and the Son together is worshipped and glorified; Who spake by the Prophets. In one Holy, Catholic, and Apostolic Church. I acknowledge one Baptism for the remission of sins. I look for the resurrection of the dead, and the life of the world to come. Amen.
+
+> Once.
+
+# The Beginning Prayers {beginning}
+Glory to Thee, our God, glory to Thee.
+
+O Heavenly King, the Comforter, Spirit of Truth, Who art in all places and fillest all things; Treasury of good things and Giver of life: come and take up Thine abode in us, and cleanse us from every stain, and save our souls, O Good One.
+
+O Holy God, Holy Mighty, Holy Immortal One, have mercy upon us. (Thrice.)
+
+Glory to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages. Amen.
+
+O All-holy Trinity, have mercy upon us. O Lord, wash away our sins. O Master, pardon our transgressions. O Holy One, visit and heal our infirmities, for Thy Name's sake.
+
+Lord, have mercy. (Thrice.)
+
+Glory to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages. Amen.
+
+Our Father, Who art in heaven, hallowed be Thy Name; Thy kingdom come; Thy will be done, on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from the evil one.
+
+For Thine is the kingdom, and the power, and the glory, of the Father, and of the Son, and of the Holy Spirit, now and ever, and unto ages of ages. Amen.
+
+# Hymns on Waking {morning-hymns}
+Out of the darkness of the night Thou hast raised me, O Lord, as Thou didst raise Thy Son from the grave on the third day. Raise me also from the sleep of sin, and let me walk this day in the light of Thy face.
+
+Glory to the Father, and to the Son, and to the Holy Spirit.
+
+The night is far spent and the day is at hand: I put off the works of darkness, O Christ, and take up the armour of light. Clothe me in it, for I have nothing of my own to wear before Thee.
+
+Both now and ever, and unto ages of ages. Amen.
+
+O Mother of God, who didst bear the Light that never sets: let it shine upon my soul this morning, and pray to thy Son that I may keep this day without sin.
+
+# A Prayer to the Holy Trinity {to-the-trinity}
+Lord, have mercy. (Twelve times.)
+
+O Most Holy Trinity, Father, Son, and Holy Spirit, one God Whom I worship: I give Thee thanks that Thou hast kept me through the night, though I deserved no keeping, and hast given me yet another day in which to repent. I have nothing to bring Thee but this morning and my need of Thee; take them both. Make my mind sober, my heart attentive, and my will obedient, that whatever this day holds, I may do it as before Thine eyes. For Thou art holy and lovest mankind, and to Thee is due all glory, now and ever, and unto ages of ages. Amen.
+
+# O Come, Let Us Worship {come-let-us-worship}
+O come, let us worship God our King.
+
+O come, let us worship and fall down before Christ, our King and our God.
+
+O come, let us worship and fall down before the very Christ, our King and our God.
+
+> With a bow at each.
+
+# Psalm 50 {psalm-50}
+Have mercy upon me, O God, according to thy great mercy; and according to the multitude of thy compassions blot out my transgression.
+
+Wash me thoroughly from mine iniquity, and cleanse me from my sin.
+
+For I am conscious of mine iniquity; and my sin is continually before me.
+
+Against thee only have I sinned, and done evil before thee: that thou mightest be justified in thy sayings, and mightest overcome when thou art judged.
+
+For, behold, I was conceived in iniquities, and in sins did my mother conceive me.
+
+For, behold, thou lovest truth: thou hast manifested to me the secret and hidden things of thy wisdom.
+
+Thou shalt sprinkle me with hyssop, and I shall be purified: thou shalt wash me, and I shall be made whiter than snow.
+
+Thou shalt cause me to hear gladness and joy: the afflicted bones shall rejoice.
+
+Turn away thy face from my sins, and blot out all mine iniquities.
+
+Create in me a clean heart, O God; and renew a right spirit in my inward parts.
+
+Cast me not away from thy presence; and remove not thy Holy Spirit from me.
+
+Restore to me the joy of thy salvation: establish me with thy directing Spirit.
+
+Then will I teach transgressors thy ways; and ungodly men shall turn to thee.
+
+Deliver me from blood-guiltiness, O God, the God of my salvation: and my tongue shall joyfully declare thy righteousness.
+
+O Lord, thou shalt open my lips; and my mouth shall declare thy praise.
+
+For if thou desiredst sacrifice, I would have given it: thou wilt not take pleasure in whole-burnt-offerings.
+
+Sacrifice to God is a broken spirit: a broken and humbled heart God will not despise.
+
+Do good, O Lord, to Sion in thy good pleasure; and let the walls of Jerusalem be built.
+
+Then shalt thou be pleased with a sacrifice of righteousness, offering, and whole-burnt-sacrifices: then shall they offer calves upon thine altar.
+
+# The Symbol of Faith {creed}
+I believe in one God, the Father Almighty, Maker of heaven and earth, and of all things visible and invisible.
+
+And in one Lord Jesus Christ, the only-begotten Son of God, begotten of His Father before all worlds; Light of Light, very God of very God; begotten, not made; being of one essence with the Father; by Whom all things were made; Who for us men and for our salvation came down from heaven, and was incarnate by the Holy Spirit of the Virgin Mary, and was made man; and was crucified also for us under Pontius Pilate, and suffered, and was buried; and the third day He rose again, according to the Scriptures; and ascended into heaven, and sitteth on the right hand of the Father; and He shall come again with glory to judge both the quick and the dead; Whose kingdom shall have no end.
+
+And in the Holy Spirit, the Lord and Giver of life, Who proceedeth from the Father; Who with the Father and the Son together is worshipped and glorified; Who spake by the Prophets.
+
+In one Holy, Catholic, and Apostolic Church. I acknowledge one Baptism for the remission of sins. I look for the resurrection of the dead, and the life of the world to come. Amen.
+
+# A Prayer for a Clean Heart {clean-heart}
+O God, Who searchest the hearts and reins, and from Whom no creature is hidden: create in me a clean heart, and renew a right spirit within me. Thou knowest how my heart is divided; how it turns from Thee to vanities, and how often the good that I would, I do not, and the evil that I would not, that I do. Gather it into one, O Lord, that it may fear Thy Name. Wash from my memory the stains the years have left there, and let no image of sin that I have looked upon rise up against me this day. Plant in its place the remembrance of Thee, and let it put down deep roots, so that when the wind of temptation blows, I am not torn up. For Thou art the Physician of our souls and bodies, and to Thee we send up glory, to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages. Amen.
+
+# Thanksgiving for the Night {thanks-for-the-night}
+I thank Thee, O Lord my God, that Thou hast brought me through the darkness of this night, and hast not let the enemy prevail against me. Thou didst keep watch when I could not; Thou didst guard my soul while my body lay still as in death; and now Thou hast called me again into the light. As Thou hast raised me from my bed, raise me also from the sins I carry, and let me not waste the day Thou hast given. Every breath is Thy gift, and every morning a sign of the Resurrection. Glory to Thee, O Christ our God, our hope, glory to Thee. Amen.
+
+# The Offering of the Day {offering}
+O Lord, I know not what this day will bring, but Thou knowest, for my days are in Thy hand. Into that hand I give this day: my work and my rest, my words and my silence, my eyes and all they look upon, the hours when I am seen and the hours when no one sees. Whatever comes, let me receive it as from Thee. If it be joy, let me give thanks; if it be trouble, let me not murmur; if it be temptation, let me flee to Thee at once and not linger. Bless those whom I shall meet, and let me be no stumbling-block to any of them. For blessed art Thou unto the ages of ages. Amen.
+
+# For the Guarding of the Eyes {guard-the-eyes}
+O Lord, Thou didst make the eye to behold Thy glory in all Thy works, and I have made it a window for every vanity. Turn away mine eyes, that I may not behold vanity, and set a watch before them, as Thou settest a watch before the mouth. Let me look upon every man and every woman as Thine image, and never as a thing to be used. When an unclean sight is set before me, turn my eyes away at once, before the thought takes root; and if I have looked already, let me not look again. Thou hast said, Blessed are the pure in heart, for they shall see God. Make me pure, that I may see Thee. Through the prayers of Thy most pure Mother, who never knew defilement, and of all Thy Saints. Amen.
+
+# Against the Passions {against-the-passions}
+O Lord Jesus Christ, Who wast tempted in all things as we are, yet without sin: Thou knowest the weakness of my flesh and the cunning of the enemy. Let me not be overcome by the passion that has so often made me its slave. Break its chains, O Lord, and let me not take them up again. When it comes against me, let me remember Thy Cross, and how Thou wast stripped and wounded for the sins I have loved. Give me strength to cut off the first thought, patience to bear the struggle, and humility to call upon Thee before I fall, and not only after. I cannot conquer this by myself; do Thou conquer it in me. For Thine is the victory, and the kingdom, and the power, and the glory, together with Thine unoriginate Father and Thine all-holy, good, and life-giving Spirit, now and ever, and unto ages of ages. Amen.
+
+# To Our Lord Jesus Christ {to-christ-morning}
+O Lord Jesus Christ, Light of the world, Who didst rise from the tomb at the dawning of the day: dawn also in my heart. I have loved darkness rather than light, and hid my deeds where I thought no eye could see; but nothing is hidden from Thee. Turn not Thy face from me. Thou didst eat with publicans and sinners, and forgive the woman who washed Thy feet with her tears, and open paradise to the thief. Receive me also, the least of these, and let me not go from Thee this day. Be my companion on the road, my guard in the hour of danger, and my rest when the day is done. For Thou art my God, and I know no other, and to Thee I give glory, with Thy Father and Thy Spirit, now and ever, and unto ages of ages. Amen.
+
+# To the Holy Spirit {to-the-spirit}
+O Holy Spirit, Lord and Giver of life, Who proceedest from the Father and restest in the Son: come, as Thou camest upon the Apostles, and kindle in me the fire that burns away what is unclean. Where my heart is cold, warm it; where it is hard, soften it; where it is stained, wash it. Teach me to pray, for I know not how to pray as I ought. Make my body Thy temple again, and let me not defile what Thou hast sanctified. Give me Thy fruits, love, joy, peace, patience, kindness, goodness, faithfulness, meekness, and above all self-control, that I may be master of my desires and not their servant. Glory to Thee, O Holy Spirit, with the Father and the Son, now and ever, and unto ages of ages. Amen.
+
+# To the Most Holy Theotokos {to-the-theotokos-morning}
+O most holy Lady, Mother of our God, purer than the angels and higher than the heavens: thou didst keep thy body and thy soul for God alone, and so wast made worthy to bear Him Whom the heavens cannot contain. Look upon me, who have not kept mine. I come to thee as a child who has fallen in the mire comes to his mother, ashamed, yet knowing where to run. Pray to thy Son for me this day. Spread over me the protection of thy veil, and let not the enemy find me unguarded. Teach me the purity thou didst love, and the obedience with which thou saidst, Behold the handmaid of the Lord. Most holy Theotokos, save us. Amen.
+
+# To the Holy Guardian Angel {to-the-angel-morning}
+O holy Angel of God, my guardian, given to me at my baptism to keep me in all my ways: I have grieved thee many times, and driven thee from me with the smoke of my sins, as bees are driven from the hive; yet thou hast not forsaken me. Stand by me this day. When I am tempted, stir my conscience; when I am careless, wake me; when I turn toward evil, turn me back. Keep me from every snare of the enemy, and lead me, by whatever road God wills, to the kingdom of heaven. Pray to the Lord for me, that He may have mercy on me and save my soul. Amen.
+
+# To the Saint Whose Name One Bears {to-the-saint}
+> Here name the saint whose name you bear.
+
+O holy N., whose name I was given in baptism: thou hast fought the good fight, finished the course, and kept the faith, and now thou standest before the throne of God. Remember me, who bear thy name but not yet thy likeness. Pray for me, that I may finish my course as thou didst finish thine. Amen.
+
+# Hail, O Virgin Theotokos {hail-theotokos}
+Hail, O Virgin Theotokos, Mary full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, for thou hast borne the Saviour of our souls.
+
+# For the Living {for-the-living}
+Save, O Lord, and have mercy upon Thy holy Church; upon our bishop N., and all the priests and deacons and all who serve Thee; upon the land in which we live, and all who govern it; upon my father and my mother, my brothers and sisters, my husband or my wife, my children, my godparents and godchildren, my spiritual father, my friends and benefactors, and all my kin.
+
+> Here name them.
+
+Have mercy upon those who hate me and those who wrong me, and let them not perish because of me. Remember those who fight the battle that I fight, who are tempted as I am tempted and fall as I fall: raise them up together with me, and let none of us despair. Visit the sick, comfort the sorrowing, set free the captive, guide the traveller, and grant to all that ask what is good for their salvation. Amen.
+
+# For the Departed {for-the-departed}
+Give rest, O Lord, to the souls of Thy servants who have fallen asleep: my parents and my kin, my benefactors, and all who have gone before us in the hope of the resurrection.
+
+> Here name them.
+
+Forgive them every sin, voluntary and involuntary, and bring them into the light of Thy countenance, where there is neither sorrow nor sighing, but life everlasting. Remember also those who have no one to pray for them. For Thou art the Resurrection, and the Life, and the Repose of Thy servants who have fallen asleep, O Christ our God, and to Thee we send up glory, with Thine unoriginate Father and Thine all-holy, good, and life-giving Spirit, now and ever, and unto ages of ages. Amen.
+
+# Dismissal {dismissal}
+Meet is it in very truth to bless thee, O Theotokos, ever-blessed and all-undefiled, and the Mother of our God. More honourable than the Cherubim, and beyond compare more glorious than the Seraphim, thou who without defilement barest God the Word, true Theotokos, we magnify thee.
+
+Glory to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages. Amen.
+
+Lord, have mercy. (Thrice.)
+
+Through the prayers of our holy Fathers, O Lord Jesus Christ our God, have mercy upon us and save us. Amen.
+
+# Evening Prayers {evening}
+> Said before sleep. The Beginning Prayers and the Dismissal are the same as in the morning.
+
+# Evening Hymns {evening-hymns}
+The day is ended, O Lord, and I stand before Thee with empty hands. I have spent what Thou gavest me, and much of it on vanity. Have mercy upon me, O Lord, have mercy upon me.
+
+Glory to the Father, and to the Son, and to the Holy Spirit.
+
+Let my prayer be set forth before Thee as incense, and the lifting up of my hands as the evening sacrifice. Receive this poor prayer, the last labour of my day, and make it a sweet savour before Thee.
+
+Both now and ever, and unto ages of ages. Amen.
+
+O Theotokos, door of heaven: open to me the door of repentance, and let me not sleep in sin, lest I sleep in death.
+
+# Thanksgiving for the Day {thanks-for-the-day}
+I thank Thee, O Lord my God, for all that this day has held: for the bread I have eaten and the work I have done, for those I have met and the words that were spoken to me, for every grace I noticed and the many I did not. Thou wast with me in every hour, even in the hours when I forgot Thee. Forgive me that I so often lived this day as though Thou wert far away. Receive my thanks, small as they are, and teach me to be more grateful tomorrow. For every good gift and every perfect gift is from above, coming down from Thee, the Father of lights, and to Thee be glory, now and ever, and unto ages of ages. Amen.
+
+# A Prayer of Examination {examination}
+> First stand in silence and go over the day from the morning until now: where you were, what you saw, what you said, what you thought, and what you did. Do not excuse yourself. Then say:
+
+O Lord, Thou hast seen this whole day, and nothing in it is hidden from Thee. Thou hast seen where I was faithful and where I failed; where I fled temptation and where I lingered with it; the word I should have spoken and did not, and the word I spoke and should not have. I confess them to Thee, not to be condemned, but to be healed. Enter not into judgment with Thy servant, for in Thy sight shall no man living be justified. Forgive what I have done; give me sorrow for it without despair; and strengthen me to do better tomorrow. Amen.
+
+# A Daily Confession {confession}
+> A mirror, not a list to be read through. Stop where your conscience stops you, and name it before God.
+
+O Lord, my Maker and my Judge, before Whom I shall one day stand: I lay before Thee now what I have done, that I may not have to answer for it then.
+
+Against Thee, O God: I have prayed carelessly, or not at all. I have put other things before Thee, and been ashamed of Thee before men. I have taken Thy Name lightly, and come to Thy house without fear.
+
+Against my neighbour: I have been angry and impatient. I have judged, mocked, and spoken ill. I have lied, boasted, and envied. I have not forgiven those who wronged me, nor helped those I could have helped.
+
+Against my own soul and body: I have looked upon what defiles, and dwelt upon unclean thoughts, and given my body what it wanted and not what it needed. I have wasted the hours Thou gavest me. I have put off repentance to another day.
+
+For all these, and for those I have forgotten, I ask Thy pardon. Remember not the sins of my youth, nor my sins of ignorance; remember me according to Thy mercy, for Thy goodness' sake, O Lord. Amen.
+
+# To the Holy Spirit at Evening {to-the-spirit-evening}
+O Comforter, Spirit of Truth, Who wast sent to abide with us for ever: abide with me this night. Calm my thoughts, which run here and there like water; still my heart, which is troubled about many things. Drive from me every unclean spirit that would come near me in the dark, and fill the place of my rest with Thy holy peace, that I may lie down in it and sleep. Glory to Thee, O Holy Spirit, with the Father and the Son, now and ever, and unto ages of ages. Amen.
+
+# For Purity through the Night {evening-purity}
+O Lord, Who givest sleep to Thy beloved: guard me this night, body and soul. Let no unclean thought enter as I fall asleep, no shameful image visit me in dreams, and no defilement come upon me in the night. If the enemy should come against me while I sleep, drive him away by the power of Thy Cross. Let my bed be pure and my rest holy, that I may rise in the morning with a clean conscience to glorify Thee. Keep me as the apple of an eye, and shelter me under the shadow of Thy wings. Amen.
+
+# Short Prayers for the Night {night-watches}
+> Say these on lying down, or whenever you wake in the night, with the sign of the Cross at each.
+
+O Lord, I have done no good thing before Thee today; let me begin tomorrow.
+
+O Lord, guard my eyes, my ears, and my heart.
+
+O Lord, give me tears for my sins.
+
+O Lord, remember me when Thou comest in Thy kingdom.
+
+O Lord, let me not be ashamed of Thee before men.
+
+O Lord, give me strength against the passion that troubles me.
+
+O Lord, teach me to love those I find it hard to love.
+
+O Lord, make me humble, for I cannot make myself so.
+
+O Lord, let me remember my death, and not fear it.
+
+O Lord, grant me a good answer at Thy dread judgment seat.
+
+O Lord, keep those I love, and those who have no one.
+
+O Lord, let me rise in the morning to praise Thee.
+
+# To Our Lord Jesus Christ at Night {to-christ-evening}
+O Lord Jesus Christ, Who didst sleep in the boat while the storm raged, and didst rise and rebuke the wind: the night is coming, and I am afraid of the storms within me. Abide in my boat, O Lord, and let me not sink. As Thou didst lay Thy body in the tomb and rise again on the third day, let me lay down my body now in hope, and raise me tomorrow to newness of life. Forgive me the sins of this day, and receive me under the shelter of Thy wings. For Thou art our rest and our resurrection, and to Thee we give glory, with Thy Father and Thy Spirit, now and ever, and unto ages of ages. Amen.
+
+# To the Most Holy Theotokos at Night {to-the-theotokos-evening}
+O most pure Theotokos, who didst stand by the Cross of thy Son when all had fled: stand by me also this night. I have nothing to offer thee but a soiled conscience and a weary heart; take them to thy Son, and ask Him to wash them. Cover me with thy protection while I sleep, and wake me, if it be His will, to a better day than this. Let me not die in my sins, but grant me, before the end, true repentance. Most holy Theotokos, save us. Amen.
+
+# To the Holy Guardian Angel at Night {to-the-angel-evening}
+O holy Angel of God, who hast watched over me since my baptism: I have not been an easy charge to keep this day. Thou sawest what I looked upon, and heardest what I said, and knewest what I thought; and still thou didst not leave me. Forgive me, and pray to God for me. Stand by my bed this night and keep far from me every power of darkness. When I wake, let thine be the first hand upon me, turning me to prayer; and at the last, when my soul goes out of this body, forsake me not, but bring me before the face of God. Amen.
+
+# To the Victorious Chieftain {champion}
+We, thy servants, delivered from calamities, do offer unto thee, O Theotokos, who as a victorious Chieftain warrest for us, songs of triumph and thanksgiving. Do thou, who hast might invincible, free us from all assaults, that we may cry unto thee: Hail, O Bride unwedded!
+
+# Before the Precious Cross {before-the-cross}
+> Make the sign of the Cross over yourself and over your bed, and say:
+
+Let God arise, and let his enemies be scattered; and let them that hate him flee from before him.
+
+As smoke vanishes, let them vanish: as wax melts before the fire, so let the sinners perish from before God.
+
+O Cross of Christ, sign of His victory, before which the powers of darkness cannot stand: I set thee over my bed and over my heart this night. Let every evil thing flee from me as darkness flees the morning, for He Who hung upon thee for my sake has conquered death and trampled down the enemy. Guard me in His Name, the Name of our Lord Jesus Christ, to Whom be glory unto the ages of ages. Amen.
+
+# On Lying Down {lying-down}
+I will both lie down in peace and sleep, for Thou, Lord, only makest me to dwell in safety.
+
+Into Thy hands I commit my spirit: Thou hast redeemed me, O Lord God of truth. Keep me as the apple of an eye, and let me rise to praise Thee. Amen.
+
+> Then lie down with the Jesus Prayer, and sleep.
+
+# Prayers through the Day {through-the-day}
+> Short prayers for the hours between morning and evening.
+
+# Before Any Work {before-work}
+Bless, O Lord, the work I now begin. I know that without Thee I can do nothing, and so I do not begin it alone. Guide my hands and my mind; let me do this work well and honestly, for Thy glory and the good of others. If it goes well, let me not be proud; if it goes badly, let me not lose heart. Amen.
+
+# After Work {after-work}
+Glory to Thee, O Lord, Who hast brought this work to its end. Whatever in it was good was Thine; whatever was poor or careless was mine. Forgive me the one, and accept the other. Amen.
+
+# Before a Meal {before-meals}
+The eyes of all wait upon thee; and thou givest them their food in due season.
+
+Thou openest thine hands, and fillest every living thing with pleasure.
+
+Bless, O Lord, this food and those who prepared it, and give bread to those who have none. Let me eat with thanksgiving and not with greed, and rise from this table to serve Thee. Amen.
+
+# After a Meal {after-meals}
+Thou hast fed us, O Lord, from Thy bounty; blessed art Thou. As Thou hast filled our bodies, fill also our souls with Thy grace, and let us not forget the hungry. Glory to Thee, O Lord, glory to Thee. Amen.
+
+# Before Reading the Holy Scriptures {before-scripture}
+Unveil Thou mine eyes, and I shall perceive wondrous things out of Thy law. O Lord, Who didst open the minds of Thy disciples to understand the Scriptures, open mine also. Let me not read Thy word as a stranger, nor only to know it, but to do it. Let it be a lamp to my feet and a light to my paths. Amen.
+
+# On Leaving the House {leaving-home}
+O Lord, I go out into the world, where many things will be set before my eyes. Go Thou with me. Keep my going out and my coming in; guard my eyes and my heart, and bring me home again without sin. Amen.
+
+# Before Taking Up the Phone {before-the-phone}
+O Lord, Who seest in secret: I take into my hand a thing that can show me the whole world, the good and the evil together. Let me use it as Thy servant, and not become its slave. Guard my eyes from every image that defiles, and my hand from seeking what I should not see. Let me not waste in it the hours Thou hast given me. And if I am tempted, let me put it down at once and call upon Thy Name: Lord Jesus Christ, Son of God, have mercy on me. Amen.
+
+# In Temptation {in-temptation-part}
+> Prayers for the struggle, for a fall, and for the days when the struggle is long.
+
+# In the Hour of Temptation {in-temptation}
+> When temptation comes, do not argue with it. Stop, make the sign of the Cross, and say:
+
+O God, draw nigh to my help; O Lord, make haste to help me.
+
+Lord Jesus Christ, Son of God, have mercy on me, a sinner.
+
+O Lord, I am weak, and this is stronger than I; but Thou art stronger than it. Stand between me and it, and let me not be overcome, for Thy Name's sake. Amen.
+
+> Then leave the place, or put the thing away, and turn to some other work.
+
+# When Unclean Thoughts Come {against-thoughts}
+O Lord, these thoughts are not from Thee, and I do not want them. I will not dwell on them, nor argue with them; I turn from them to Thee. Thou didst say to the wind and the sea, Peace, be still: say it now to my mind. Let the Name of Jesus be in my heart, and let every unclean thought fall to the ground before it. Amen.
+
+# After a Fall {after-a-fall}
+> Do not wait, and do not hide. Get up at once, and say:
+
+O Lord, I have fallen again, and I am ashamed. I knew what I was doing, and I did it; I have no excuse. But I will not run from Thee, as Adam hid himself among the trees of the garden. Here I am. Thou didst not cast away the prodigal when he came home, but ran to meet him while he was yet a great way off: run to meet me also. Let me not add despair to my sin, for that is what the enemy desires. Wash me, raise me, and set my feet again upon the way. I begin again today. Have mercy upon me, O God, according to Thy great mercy. Amen.
+
+> When you can, make your confession to your spiritual father.
+
+# Against Despondency {against-despondency}
+O Lord, my soul is heavy, and I find no joy in anything. Every effort seems useless and every prayer dry. But Thou art the same in my darkness as in my light. I will not believe the voice that tells me Thou hast left me, for Thou hast said, I will never leave thee, nor forsake thee. Lift up my head. Give me strength for the next small thing, and the next, until the light returns. Wherefore art thou very sad, O my soul? Hope in God, for I will yet give thanks to Him. Amen.
+
+# For One Who Struggles {for-a-brother}
+> For a friend, or anyone you know, who fights the same battle.
+
+O Lord, remember Thy servant N., who struggles as I struggle. Thou knowest his wounds and his falls, and how hard he tries. Let him not despair. Give him strength in the hour of temptation, and quick repentance after a fall. Let me help him and not judge him, and let neither of us be ashamed to ask the other for prayer. Amen.
+
+# Thanksgiving for a Day Kept Pure {thanks-for-purity}
+Glory to Thee, O Lord, glory to Thee! Thou hast kept me this day. It was not my strength but Thy grace, and I know how quickly I would fall without it. Let me not boast, lest I fall tomorrow, but give thanks and stay watchful. Every day kept is Thy gift: I thank Thee for this one, and I ask Thee for the next. Amen.
+
+# At the Beginning of a Struggle {at-the-beginning}
+> For the first day of a fast, a new start, or a vow of watchfulness.
+
+O Lord, I set out today to put away what has held me captive. I have tried before and failed; I do not trust myself, but I trust Thee. Be with me in every one of the days ahead. When I am tired, carry me; when I would turn back, hold me; when I fall, raise me up. Let this be not a burden I take up alone but a road I walk with Thee, and let it end in freedom and in joy. Amen.
+
+# At the End of a Struggle {at-the-end}
+Glory to Thee, O God, Who hast brought me to this day! I did not think I could, and I could not; Thou didst. Every day of it was Thy gift. Let me not now grow careless, as though the battle were over; the enemy does not rest, and neither will I. Keep me free, and let what Thou hast begun in me go on unto the end. Amen.
+
+# The Jesus Prayer {jesus-prayer}
+Lord Jesus Christ, Son of God, have mercy on me, a sinner.
+
+> Say it slowly and with attention, many times; on the prayer rope, once for each knot. When the mind wanders, bring it back without anger and begin again.
+
+# The Prayer of St. Ephraim the Syrian {ephraim}
+O Lord and Master of my life, grant not unto me a spirit of slothfulness, of discouragement, of lust of power, of vain babbling.
+
+But vouchsafe unto me, Thy servant, the spirit of continence, of meekness, of patience, and of love.
+
+Yea, O Lord and King, grant that I may perceive my own transgressions, and judge not my brother; for blessed art Thou unto ages of ages. Amen.
+
+> Said in the Great Fast, with a prostration after each part. Then twelve bows, saying each time: O God, cleanse me, a sinner. Then the whole prayer once more, with one prostration at the end.
+
+# For Others {for-others}
+> Prayers for those we love, and those we find hard to love.
+
+# For a Husband or Wife {for-spouse}
+O Lord, Who didst bless the marriage in Cana of Galilee, and make the two to be one flesh: bless my husband (my wife). Keep our love pure and faithful, and let nothing come between us, whether in deed, or in the eyes, or in the heart. Where I have wounded my spouse, heal it; where I have been unfaithful even in thought, forgive me. Let us help one another toward Thy kingdom. Amen.
+
+# For Children {for-children}
+O Lord, Who didst take the little children in Thine arms and bless them: bless my children (my godchildren). Keep them in Thy faith and in Thy fear. Guard their eyes and their hearts in a world that would steal both, and let them not learn from me any sin. Where I cannot be with them, be Thou with them; and bring them, and me with them, into Thy kingdom. Amen.
+
+# For the Sick {for-the-sick}
+O Physician of our souls and bodies, Who didst heal every sickness and every infirmity among the people: visit Thy servant N., who is sick. Ease his pain, raise him up from his bed of suffering, and give him patience while he bears it. If it be Thy will, restore him to health; and in all things, save his soul. Amen.
+
+# For Those Who Have Wronged Me {for-enemies}
+O Lord, Who didst pray upon the Cross for those who crucified Thee: I pray for N., who has wronged me. I do not feel forgiveness yet; I choose it. Bless him, and do him good, and do not hold this against him. Take the bitterness out of my heart, lest it poison me, and let me pray for him until I can mean it. Amen.
+
+# Holy Communion {communion}
+> These do not replace the preparation the Church gives, the Canon and the Prayers before Communion, which are in the Service Book in this library. They may be said on the morning of receiving, and after.
+
+# Before Holy Communion {before-communion}
+O Lord, I am not worthy that Thou shouldest come under my roof; yet Thou hast said, He that eateth My flesh and drinketh My blood dwelleth in Me, and I in him. Trusting in Thy word and not in my worthiness, I come. Cleanse me from every defilement of flesh and spirit; let Thy holy Body and precious Blood be to me not unto judgment, but unto the healing of soul and body; and let me keep Thee in a pure heart. Amen.
+
+# Thanksgiving after Holy Communion {after-communion}
+Glory to Thee, O God! Glory to Thee! Thou hast fed me with Thy Body and given me to drink of Thy Blood. Let me not now go back to the things I loved before. Thou hast come to dwell in me; keep me as Thy dwelling. Guard my eyes, which have seen Thy holy Mysteries; my lips, which have received Thee; my body, which Thou hast made Thy temple. Through the prayers of Thy most pure Mother and of all Thy Saints, keep me in Thy grace. Amen.
+
+# The Days of the Week {days}
+> Each day the Church keeps its own remembrance. On Sunday, the Resurrection; on Monday, the holy Angels; on Tuesday, St. John the Forerunner; on Wednesday and Friday, the Cross; on Thursday, the Apostles and St. Nicholas; on Saturday, all the Saints and the departed. The morning prayers take the prayer of the day.
+
+# Sunday: The Resurrection {morning-commemoration-0}
+O Christ our God, Who on this first day didst rise from the dead, trampling down death by death: raise me also from the death of sin. Let this Lord's day be holy to me; let me keep it with prayer and with joy, and come to Thy Church to receive Thee. Glory to Thy holy Resurrection, O Lord. Amen.
+
+# Monday: The Holy Angels {morning-commemoration-1}
+O Lord of hosts, Who madest the bodiless powers to stand before Thee in purity and to cry without ceasing, Holy, Holy, Holy: on this day when Thy Church remembers them, grant that I may learn from them to serve Thee without distraction. Let Thine Archangels Michael and Gabriel and all the heavenly hosts guard me, and let me not grieve them by an unclean life. Amen.
+
+# Tuesday: St. John the Forerunner {morning-commemoration-2}
+O holy John, Forerunner and Baptist of Christ, voice of one crying in the wilderness: thou didst call all men to repentance, and didst not spare even kings. Call me also, who am slow to repent. Pray that I may make straight in my heart the way of the Lord, and that, like thee, I may decrease, that He may increase. Amen.
+
+# Wednesday: The Cross and the Theotokos {morning-commemoration-3}
+O Lord, on this day Thou wast betrayed by Thy disciple for thirty pieces of silver. Let me not betray Thee for any pleasure of this world. Through the prayers of Thy Mother, who stood by Thy Cross, keep me faithful when it costs me something to be faithful. Amen.
+
+# Thursday: The Holy Apostles and St. Nicholas {morning-commemoration-4}
+O Lord, Who didst send Thine Apostles into all the world, and gavest Thy Church the holy Nicholas as an example of faith and gentleness: through their prayers keep me in the faith they handed down, and make me, in my small place, a witness to Thee. Amen.
+
+# Friday: The Precious Cross {morning-commemoration-5}
+O Lord Jesus Christ, Who on this day didst stretch out Thy hands upon the Cross and suffer for us: let me not forget, today of all days, what my sins have cost Thee. Teach me to keep the fast, to deny myself, and to take up my cross and follow Thee. Amen.
+
+# Saturday: All the Saints and the Departed {morning-commemoration-6}
+O Lord, on this day of rest Thy Church remembers all who have died in the faith. Give rest to them, and to all I have known and loved who have gone before me. Through the prayers of all Thy Saints, who were men and women like me and overcame, grant me also to overcome, and to be counted among them at the last. Amen.
+
+# The Psalms of the Day {psalms}
+> The morning prayers take one of the psalms of Matins, and the evening prayers one of the psalms of Vespers and Compline, changing with the day of the week.
+
+# Psalm 117 {morning-psalm-0}
+Alleluia. Give thanks to the Lord; for he is good: for his mercy endures for ever.
+
+Let now the house of Israel say, that he is good: for his mercy endures for ever.
+
+Let now the house of Aaron say, that he is good: for his mercy endures for ever.
+
+Let now all that fear the Lord say, that he is good: for his mercy endures for ever.
+
+I called on the Lord out of affliction: and he hearkened to me, so as to bring me into a wide place.
+
+The Lord is my helper; and I will not fear what man shall do to me.
+
+The Lord is my helper; and I shall see my desire upon mine enemies.
+
+It is better to trust in the Lord than to trust in man.
+
+It is better to hope in the Lord, than to hope in princes.
+
+All nations compassed me about: but in the name of the Lord I repulsed them.
+
+They completely compassed me about: but in the name of the Lord I repulsed them.
+
+They compassed me about as bees do a honeycomb, and they burst into flame as fire among thorns: but in the name of the Lord I repulsed them.
+
+I was thrust, and sorely shaken, that I might fall: but the Lord helped me.
+
+The Lord is my strength and my song, and is become my salvation.
+
+The voice of exultation and salvation is in the tabernacles of the righteous: the right hand of the Lord has wrought mightily.
+
+The right hand of the Lord has exalted me: the right hand of the Lord has wrought powerfully.
+
+I shall not die, but live, and recount the works of the Lord.
+
+The Lord has chastened me sore: but he has not given me up to death.
+
+Open to me the gates of righteousness: I will go into them, and give praise to the Lord.
+
+This is the gate of the Lord: the righteous shall enter by it.
+
+I will give thanks to thee; because thou hast heard me, and art become my salvation.
+
+The stone which the builders rejected, the same is become the head of the corner.
+
+This has been done of the Lord; and it is wonderful in our eyes.
+
+This is the day which the Lord has made: let us exult and rejoice in it.
+
+O Lord, save now: O Lord, send now prosperity.
+
+Blessed is he that comes in the name of the Lord: we have blessed you out of the house of the Lord.
+
+God is the Lord, and he has shined upon us: celebrate the feast with thick branches, binding the victims even to the horns of the altar.
+
+Thou art my God, and I will give thee thanks: thou art my God, and I will exalt thee. I will give thanks to thee, for thou hast heard me, and art become my salvation.
+
+Give thanks to the Lord; for he is good: for his mercy endures for ever.
+
+# Psalm 3 {morning-psalm-1}
+O Lord, why are they that afflict me multiplied? many rise up against me.
+
+Many say concerning my soul, There is no deliverance for him in his God.
+
+But thou, O Lord, art my helper: my glory, and the one that lifts up my head.
+
+I cried to the Lord with my voice, and he heard me out of his holy mountain.
+
+I lay down and slept; I awaked; for the Lord will help me.
+
+I will not be afraid of ten thousands of people, who beset me round about.
+
+Arise, Lord; deliver me, my God: for thou hast smitten all who were without cause mine enemies; thou hast broken the teeth of sinners.
+
+Deliverance is the Lord's, and thy blessing is upon thy people.
+
+# Psalm 37 {morning-psalm-2}
+O Lord, rebuke me not in thy wrath, neither chasten me in thine anger.
+
+For thy weapons are fixed in me, and thou hast pressed thy hand heavily upon me.
+
+For there is no health in my flesh because of thine anger; there is no peace to my bones because of my sins.
+
+For my transgressions have gone over mine head: they have pressed heavily upon me like a weighty burden.
+
+My bruises have become noisome and corrupt, because of my foolishness.
+
+I have been wretched and bowed down continually: I went with a mourning countenance all the day.
+
+For my soul is filled with mockings; and there is no health in my flesh.
+
+I have been afflicted and brought down exceedingly: I have roared for the groaning of my heart.
+
+But all my desire is before thee; and my groaning is not hidden from thee.
+
+My heart is troubled, my strength has failed me; and the light of mine eyes is not with me.
+
+My friends and my neighbours drew near before me, and stood still; and my nearest of kin stood afar off.
+
+While they pressed hard upon me that sought my soul: and they that sought my hurt spoke vanities, and devised deceits all the day.
+
+But I, as a deaf man, heard not; and was as a dumb man not opening his mouth.
+
+And I was as a man that hears not, and who has no reproofs in his mouth.
+
+For I hoped in thee, O Lord: thou wilt hear, O Lord my God.
+
+For I said, Lest mine enemies rejoice against me: for when my feet were moved, they spoke boastingly against me.
+
+For I am ready for plagues, and my grief is continually before me.
+
+For I will declare mine iniquity, and be distressed for my sin.
+
+But mine enemies live, and are mightier than I: and they that hate me unjustly are multiplied.
+
+They that reward evil for good slandered me; because I followed righteousness.
+
+Forsake me not, O Lord my God: depart not from me.
+
+Draw nigh to my help, O Lord of my salvation.
+
+# Psalm 62 {morning-psalm-3}
+O God, my God, I cry to thee early; my soul has thirsted for thee: how often has my flesh longed after thee, in a barren and trackless and dry land!
+
+Thus have I appeared before thee in the sanctuary, that I might see thy power and thy glory.
+
+For thy mercy is better than life: my lips shall praise thee.
+
+Thus will I bless thee during my life: I will lift up my hands in thy name.
+
+Let my soul be filled as with marrow and fatness; and my joyful lips shall praise thy name.
+
+Forasmuch as I have remembered thee on my bed: in the early seasons I have meditated on thee.
+
+For thou hast been my helper, and in the shelter of thy wings will I rejoice.
+
+My soul has kept very close behind thee: thy right hand has upheld me.
+
+But they vainly sought after my soul; they shall go into the lowest parts of the earth.
+
+They shall be delivered up to the power of the sword; they shall be portions for foxes.
+
+But the king shall rejoice in God; every one that swears by him shall be praised; for the mouth of them that speak unjust things has been stopped.
+
+# Psalm 87 {morning-psalm-4}
+O Lord God of my salvation, I have cried by day and in the night before thee.
+
+Let my prayer come in before thee; incline thine ear to my supplication, O Lord.
+
+For my soul is filled with troubles, and my life has drawn nigh to Hades.
+
+I have been reckoned with them that go down to the pit; I became as a man without help;
+
+free among the dead, as the slain ones cast out, who sleep in the tomb; whom thou rememberest no more; and they are rejected from thy hand.
+
+They laid me in the lowest pit, in dark places, and in the shadow of death.
+
+Thy wrath has pressed heavily upon me, and thou hast brought upon me all thy billows.
+
+Thou hast removed my acquaintance far from me; they have made me an abomination to themselves; I have been delivered up, and have not gone forth.
+
+Mine eyes are dimmed from poverty; but I cried to thee, O Lord, all the day; I spread forth my hands to thee.
+
+Wilt thou work wonders for the dead? or shall physicians raise them up, that they shall praise thee?
+
+Shall any one declare thy mercy in the tomb? and thy truth in destruction?
+
+Shall thy wonders be known in darkness? and thy righteousness in a forgotten land?
+
+But I cried to thee, O Lord; and in the morning shall my prayer prevent thee.
+
+Wherefore, O Lord, dost thou reject my prayer, and turn thy face away from me?
+
+I am poor and in troubles from my youth; and having been exalted, I was brought low and into despair.
+
+Thy wrath has passed over me; and thy terrors have greatly disquieted me.
+
+They compassed me like water; all the day they beset me together.
+
+Thou hast put far from me every friend, and mine acquaintances because of my wretchedness.
+
+# Psalm 102 {morning-psalm-5}
+Bless the Lord, O my soul; and all that is within me, bless his holy name.
+
+Bless the Lord, O my soul, and forget not all his praises:
+
+who forgives all thy transgressions, who heals all thy diseases;
+
+who redeems thy life from corruption; who crowns thee with mercy and compassion;
+
+who satisfies thy desire with good things: so that thy youth shall be renewed like that of the eagle.
+
+The Lord executes mercy and judgment for all that are injured.
+
+He made known his ways to Moses, his will to the children of Israel.
+
+The Lord is compassionate and pitiful, long-suffering, and full of mercy.
+
+He will not be always angry; neither will he be wrathful for ever.
+
+He has not dealt with us according to our sins, nor recompensed us according to our iniquities.
+
+For as the heaven is high above the earth, the Lord has so increased his mercy toward them that fear him.
+
+As far as the east is from the west, so far has he removed our transgressions from us.
+
+As a father pities his children, the Lord pities them that fear him.
+
+For he knows our frame: remember that we are dust.
+
+As for man, his days are as grass; as a flower of the field, so shall he flourish.
+
+For the wind passes over it, and it shall not be; and it shall know its place no more.
+
+But the mercy of the Lord is from generation to generation upon them that fear him, and his righteousness to children's children;
+
+to them that keep his covenant, and remember his commandments to do them.
+
+The Lord has prepared his throne in the heaven; and his kingdom rules over all.
+
+Bless the Lord, all ye his angels, mighty in strength, who perform his bidding, ready to hearken to the voice of his words.
+
+Bless the Lord, all ye his hosts; ye ministers of his that do his will.
+
+Bless the Lord, all his works, in every place of his dominion: bless the Lord, O my soul.
+
+# Psalm 142 {morning-psalm-6}
+O Lord, attend to my prayer: hearken to my supplication in thy truth; hear me in thy righteousness.
+
+And enter not into judgment with thy servant, for in thy sight shall no man living be justified.
+
+For the enemy has persecuted my soul; he has brought my life down to the ground; he has made me to dwell in a dark place, as those that have been long dead.
+
+Therefore my spirit was grieved in me; my heart was troubled within me.
+
+I remembered the days of old; and I meditated on all thy doings: yea, I meditated on the works of thine hands.
+
+I spread forth my hands to thee; my soul thirsts for thee, as a dry land.
+
+Hear me speedily, O Lord; my spirit has failed; turn not away thy face from me, else I shall be like to them that go down to the pit.
+
+Cause me to hear thy mercy in the morning; for I have hoped in thee; make known to me, O Lord, the way wherein I should walk; for I have lifted up my soul to thee.
+
+Deliver me from mine enemies, O Lord; for I have fled to thee for refuge.
+
+Teach me to do thy will; for thou art my God; thy good Spirit shall guide me in the straight way.
+
+Thou shalt quicken me, O Lord, for thy name's sake; in thy righteousness thou shalt bring my soul out of affliction.
+
+And in thy mercy thou wilt destroy mine enemies, and wilt destroy all those that afflict my soul; for I am thy servant.
+
+# Psalm 103 {evening-psalm-0}
+Bless the Lord, O my soul. O Lord my God, thou art very great; thou hast clothed thyself with praise and honour:
+
+who dost robe thyself with light as with a garment; spreading out the heaven as a curtain.
+
+Who covers his chambers with waters; who makes the clouds his chariot; who walks on the wings of the wind.
+
+Who makes his angels spirits, and his ministers a flaming fire.
+
+Who establishes the earth on her sure foundation: it shall not be moved for ever.
+
+The deep, as it were a garment, is his covering: the waters shall stand on the hills.
+
+At thy rebuke they shall flee; at the voice of thy thunder they shall be alarmed.
+
+They go up to the mountains, and down to the plains, to the place which thou hast founded for them.
+
+Thou hast set a bound which they shall not pass, neither shall they turn again to cover the earth.
+
+He sends forth his fountains among the valleys: the waters shall run between the mountains.
+
+They shall give drink to all the wild beasts of the field: the wild asses shall take of them to quench their thirst.
+
+By them shall the birds of the sky lodge: they shall utter a voice out of the midst of the rocks.
+
+He waters the mountains from his chambers: the earth shall be satisfied with the fruit of thy works.
+
+He makes grass to grow for the cattle, and green herb for the service of men, to bring bread out of the earth;
+
+and wine makes glad the heart of man, to make his face cheerful with oil: and bread strengthens man's heart.
+
+The trees of the plain shall be full of sap; even the cedars of Libanus which he has planted.
+
+There the sparrows will build their nests; and the house of the heron takes the lead among them.
+
+The high mountains are a refuge for the stags, and the rock for the rabbits.
+
+He appointed the moon for seasons: the sun knows his going down.
+
+Thou didst make darkness, and it was night; in it all the wild beasts of the forest will be abroad:
+
+even young lions roaring for prey, and to seek meat for themselves from God.
+
+The sun arises, and they shall be gathered together, and shall lie down in their dens.
+
+Man shall go forth to his work, and to his labour till evening.
+
+How great are thy works, O Lord! in wisdom hast thou wrought them all: the earth is filled with thy creation.
+
+So is this great and wide sea: there are things creeping innumerable, small animals and great.
+
+There go the ships; and this dragon whom thou hast made to play in it.
+
+All wait upon thee, to give them their food in due season.
+
+When thou hast given it them, they will gather it; and when thou hast opened thine hand, they shall all be filled with good.
+
+But when thou hast turned away thy face, they shall be troubled: thou wilt take away their breath, and they shall fail, and return to their dust.
+
+Thou shalt send forth thy Spirit, and they shall be created; and thou shalt renew the face of the earth.
+
+Let the glory of the Lord be for ever: the Lord shall rejoice in his works;
+
+who looks upon the earth, and makes it tremble; who touches the mountains, and they smoke.
+
+I will sing to the Lord while I live; I will sing praise to my God while I exist.
+
+Let my meditation be sweet to him: and I will rejoice in the Lord.
+
+Let the sinners fail from off the earth, and transgressors, so that they shall be no more. Bless the Lord, O my soul.
+
+# Psalm 4 {evening-psalm-1}
+When I called upon him, the God of my righteousness heard me: thou hast made room for me in tribulation; pity me, and hearken to my prayer.
+
+O ye sons of men, how long will ye be slow of heart? wherefore do ye love vanity, and seek falsehood?
+
+But know ye that the Lord has done wondrous things for his holy one: the Lord will hear me when I cry to him.
+
+Be ye angry, and sin not; feel compunction upon your beds for what ye say in your hearts.
+
+Offer the sacrifice of righteousness, and trust in the Lord.
+
+Many say, Who will shew us good things? the light of thy countenance, O Lord, has been manifested towards us.
+
+Thou hast put gladness into my heart: they have been satisfied with the fruit of their corn and wine and oil.
+
+I will both lie down in peace and sleep: for thou, Lord, only hast caused me to dwell securely.
+
+# Psalm 6 {evening-psalm-2}
+O Lord, rebuke me not in thy wrath, neither chasten me in thine anger.
+
+Pity me, O Lord; for I am weak: heal me, O Lord; for my bones are vexed.
+
+My soul also is grievously vexed: but thou, O Lord, how long?
+
+Return, O Lord, deliver my soul: save me for thy mercy's sake.
+
+For in death no man remembers thee: and who will give thee thanks in Hades?
+
+I am wearied with my groaning; I shall wash my bed every night; I shall water my couch with my tears.
+
+Mine eye is troubled because of my wrath; I am worn out because of all my enemies.
+
+Depart from me, all ye that work iniquity; for the Lord has heard the voice of my weeping.
+
+The Lord has hearkened to my petition; the Lord has accepted my prayer.
+
+Let all mine enemies be put to shame and sore troubled: let them be turned back and grievously put to shame speedily.
+
+# Psalm 12 {evening-psalm-3}
+How long, O Lord, wilt thou forget me? for ever? how long wilt thou turn away thy face from me?
+
+How long shall I take counsel in my soul, having sorrows in my heart daily? how long shall my enemy be exalted over me?
+
+Look on me, hearken to me, O Lord my God: lighten mine eyes, lest I sleep in death;
+
+lest at any time mine enemy say, I have prevailed against him: my persecutors will exult if ever I should be moved.
+
+But I have hoped in thy mercy; my heart shall exult in thy salvation. I will sing to the Lord who has dealt bountifully with me, and I will sing psalms to the name of the Lord most high.
+
+# Psalm 24 {evening-psalm-4}
+To thee, O Lord, have I lifted up my soul.
+
+O my God, I have trusted in thee: let me not be confounded, neither let mine enemies laugh me to scorn.
+
+For none of them that wait on thee shall in any wise be ashamed: let them be ashamed that transgress without cause.
+
+Shew me thy ways, O Lord; and teach me thy paths.
+
+Lead me in thy truth, and teach me: for thou art God my Saviour: and I have waited on thee all the day.
+
+Remember thy compassions, O Lord, and thy mercies, for they are from everlasting.
+
+Remember not the sins of my youth, nor my sins of ignorance: remember me according to thy mercy, for thy goodness' sake, O Lord.
+
+Good and upright is the Lord: therefore will he instruct sinners in the way.
+
+The meek will he guide in judgment: the meek will he teach his ways.
+
+All the ways of the Lord are mercy and truth to them that seek his covenant and his testimonies.
+
+For thy name's sake, O Lord, do thou also be merciful to my sin; for it is great.
+
+Who is the man that fears the Lord? he shall instruct him in the way which he has chosen.
+
+His soul shall dwell in prosperity; and his seed shall inherit the earth.
+
+The Lord is the strength of them that fear him; and his covenant is to manifest truth to them.
+
+Mine eyes are continually to the Lord; for he shall draw my feet out of the snare.
+
+Look upon me, and have mercy upon me; for I am an only child and poor.
+
+The afflictions of my heart have been multiplied; deliver me from my distresses.
+
+Look upon mine affliction and my trouble; and forgive all my sins.
+
+Look upon mine enemies; for they have been multiplied; and they have hated me with unjust hatred.
+
+Keep my soul, and deliver me: let me not be ashamed; for I have hoped in thee.
+
+The harmless and upright joined themselves to me: for I waited for thee, O Lord.
+
+Deliver Israel, O God, out of all his afflictions.
+
+# Psalm 30 {evening-psalm-5}
+O Lord, I have hoped in thee; let me never be ashamed: deliver me in thy righteousness and rescue me.
+
+Incline thine ear to me; make haste to rescue me: be thou to me for a protecting God, and for a house of refuge to save me.
+
+For thou art my strength and my refuge; and thou shalt guide me for thy name's sake, and maintain me.
+
+Thou shalt bring me out of the snare which they have hidden for me; for thou, O Lord, art my defender.
+
+Into thine hands I will commit my spirit: thou hast redeemed me, O Lord God of truth.
+
+Thou hast hated them that idly persist in vanities: but I have hoped in the Lord.
+
+I will exult and be glad in thy mercy: for thou hast looked upon mine affliction; thou hast saved my soul from distresses.
+
+And thou hast not shut me up into the hands of the enemy: thou hast set my feet in a wide place.
+
+Pity me, O Lord, for I am afflicted: my eye is troubled with indignation, my soul and my belly.
+
+For my life is spent with grief, and my years with groanings: my strength has been weakened through poverty, and my bones are troubled.
+
+I became a reproach among all mine enemies, but exceedingly so to my neighbours, and a fear to mine acquaintance: they that saw me without fled from me.
+
+I have been forgotten as a dead man out of mind: I am become as a broken vessel.
+
+For I heard the slander of many that dwelt round about: when they were gathered together against me, they took counsel to take my life.
+
+But I hoped in thee, O Lord: I said, Thou art my God.
+
+My lots are in thy hands: deliver me from the hand of mine enemies,
+
+and from them that persecute me. Make thy face to shine upon thy servant: save me in thy mercy.
+
+O Lord, let me not be ashamed, for I have called upon thee: let the ungodly be ashamed, and brought down to Hades.
+
+Let the deceitful lips become dumb, which speak iniquity against the righteous with pride and scorn.
+
+How abundant is the multitude of thy goodness, O Lord, which thou hast laid up for them that fear thee! thou hast wrought it out for them that hope on thee, in the presence of the sons of men.
+
+Thou wilt hide them in the secret of thy presence from the vexation of man: thou wilt screen them in a tabernacle from the contradiction of tongues.
+
+Blessed be the Lord: for he has magnified his mercy in a fortified city.
+
+But I said in my extreme fear, I am cast out from the sight of thine eyes: therefore thou didst hearken, O Lord, to the voice of my supplication when I cried to thee.
+
+Love the Lord, all ye his saints: for the Lord seeks for truth, and renders a reward to them that deal very proudly.
+
+Be of good courage, and let your heart be strengthened, all ye that hope in the Lord.
+
+# Psalm 140 {evening-psalm-6}
+O Lord, I have cried to thee; hear me: attend to the voice of my supplication, when I cry to thee.
+
+Let my prayer be set forth before thee as incense; the lifting up of my hands as an evening sacrifice.
+
+Set a watch, O Lord, on my mouth, and a strong door about my lips.
+
+Incline not my heart to evil things, to employ pretexts for sins, with men who work iniquity: and let me not unite with their choice ones.
+
+The righteous shall chasten me with mercy, and reprove me: but let not the oil of the sinner anoint my head: for yet shall my prayer also be in their pleasures.
+
+Their mighty ones have been swallowed up near the rock: they shall hear my words, for they are sweet.
+
+As a lump of earth is crushed upon the ground, our bones have been scattered by the mouth of the grave.
+
+For mine eyes are to thee, O Lord God: I have hoped in thee; take not away my life.
+
+Keep me from the snare which they have set for me, and from the stumbling-blocks of them that work iniquity.
+
+Sinners shall fall by their own net: I am alone until I shall escape.

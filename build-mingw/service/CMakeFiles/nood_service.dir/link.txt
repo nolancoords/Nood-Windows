@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\nood_service.dir/objects.a
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\nood_service.dir/objects.a @CMakeFiles\nood_service.dir\objects1.rsp
+C:\Qt\Tools\mingw1310_64\bin\c++.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\nood_service.dir/objects.a -Wl,--no-whole-archive -o nood_service.exe -Wl,--out-implib,libnood_service.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\nood_service.dir\linkLibs.rsp

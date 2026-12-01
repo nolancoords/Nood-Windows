@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+0d968fbeb4c8806734dee5fee8eea252 app/.qt/rcc/qrc_book.cpp

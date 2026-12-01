@@ -1,0 +1,25 @@
+#pragma once
+#include <QStackedWidget>
+#include <QString>
+#include <utility>
+#include <vector>
+
+enum class Screen { Setup, Home, Library, John3, Prayers, PrayerText, PrayerRope, Widgets, Notes };
+
+// Owns navigation. Each screen is built fresh when opened.
+class MainWindow : public QStackedWidget {
+public:
+    MainWindow();
+    void open(Screen screen, const QString& key = {});
+    void back();
+    void showAccessLost(bool lost);
+
+protected:
+    void keyPressEvent(QKeyEvent*) override;
+
+private:
+    QWidget* build(Screen screen, const QString& key);
+    void render();
+    std::vector<std::pair<Screen, QString>> history_{{Screen::Setup, {}}};
+    bool accessLost_ = false;
+};
