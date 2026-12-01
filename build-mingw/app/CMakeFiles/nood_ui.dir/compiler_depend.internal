@@ -885,6 +885,7 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj
 
 app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj
  C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/home.cpp
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QCoreApplication
  C:/Qt/6.10.2/mingw_64/include/QtCore/QDateTime
  C:/Qt/6.10.2/mingw_64/include/QtCore/QLocale
  C:/Qt/6.10.2/mingw_64/include/QtCore/QSettings
@@ -929,6 +930,9 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj
  C:/Qt/6.10.2/mingw_64/include/QtCore/qcontainerinfo.h
  C:/Qt/6.10.2/mingw_64/include/QtCore/qcontainertools_impl.h
  C:/Qt/6.10.2/mingw_64/include/QtCore/qcontiguouscache.h
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication.h
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication_platform.h
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreevent.h
  C:/Qt/6.10.2/mingw_64/include/QtCore/qdarwinhelpers.h
  C:/Qt/6.10.2/mingw_64/include/QtCore/qdatastream.h
  C:/Qt/6.10.2/mingw_64/include/QtCore/qdatetime.h
@@ -964,6 +968,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj
  C:/Qt/6.10.2/mingw_64/include/QtCore/qmetatype.h
  C:/Qt/6.10.2/mingw_64/include/QtCore/qminmax.h
  C:/Qt/6.10.2/mingw_64/include/QtCore/qnamespace.h
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qnativeinterface.h
  C:/Qt/6.10.2/mingw_64/include/QtCore/qnumeric.h
  C:/Qt/6.10.2/mingw_64/include/QtCore/qobject.h
  C:/Qt/6.10.2/mingw_64/include/QtCore/qobject_impl.h
@@ -1064,6 +1069,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj
  C:/Qt/6.10.2/mingw_64/include/QtGui/qwindowdefs.h
  C:/Qt/6.10.2/mingw_64/include/QtGui/qwindowdefs_win.h
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QHBoxLayout
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QInputDialog
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QLabel
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QLineEdit
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMessageBox
@@ -1077,6 +1083,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialogbuttonbox.h
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qframe.h
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qgridlayout.h
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qinputdialog.h
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlabel.h
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlayout.h
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlayoutitem.h

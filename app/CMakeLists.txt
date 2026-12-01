@@ -14,6 +14,9 @@ add_library(nood_ui STATIC
   src/screens/widgets_preview.cpp)
 target_include_directories(nood_ui PUBLIC src)
 target_link_libraries(nood_ui PUBLIC Qt6::Widgets)
+if(NOOD_DEV_TOOLS)
+  target_compile_definitions(nood_ui PRIVATE NOOD_DEV_TOOLS)
+endif()
 
 add_executable(nood_app WIN32 src/main.cpp)
 target_link_libraries(nood_app PRIVATE nood_ui)

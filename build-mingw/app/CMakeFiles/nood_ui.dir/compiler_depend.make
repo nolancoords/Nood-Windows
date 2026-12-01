@@ -882,6 +882,7 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: C:/Users/Nolan/Documents/noo
   C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/screens.hpp
 
 app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/home.cpp \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/QCoreApplication \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QDateTime \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QLocale \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QSettings \
@@ -926,6 +927,9 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: C:/Users/Nolan/Documents/no
   C:/Qt/6.10.2/mingw_64/include/QtCore/qcontainerinfo.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qcontainertools_impl.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qcontiguouscache.h \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication.h \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication_platform.h \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreevent.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qdarwinhelpers.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qdatastream.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qdatetime.h \
@@ -961,6 +965,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: C:/Users/Nolan/Documents/no
   C:/Qt/6.10.2/mingw_64/include/QtCore/qmetatype.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qminmax.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qnamespace.h \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/qnativeinterface.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qnumeric.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qobject.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qobject_impl.h \
@@ -1061,6 +1066,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: C:/Users/Nolan/Documents/no
   C:/Qt/6.10.2/mingw_64/include/QtGui/qwindowdefs.h \
   C:/Qt/6.10.2/mingw_64/include/QtGui/qwindowdefs_win.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/QHBoxLayout \
+  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QInputDialog \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/QLabel \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/QLineEdit \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMessageBox \
@@ -1074,6 +1080,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: C:/Users/Nolan/Documents/no
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qframe.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qgridlayout.h \
+  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qinputdialog.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlabel.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlayout.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlayoutitem.h \
@@ -5579,9 +5586,9 @@ C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/shar
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/qcompare_impl.h:
 
-C:/Qt/6.10.2/mingw_64/include/QtCore/qarraydatapointer.h:
-
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlineedit.h:
+
+C:/Qt/6.10.2/mingw_64/include/QtCore/qarraydatapointer.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/q20utility.h:
 
@@ -6049,6 +6056,8 @@ C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_
 
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/nested_exception.h:
 
+C:/Qt/6.10.2/mingw_64/include/QtWidgets/QInputDialog:
+
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/new_allocator.h:
 
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/node_handle.h:
@@ -6433,6 +6442,8 @@ C:/Qt/6.10.2/mingw_64/include/QtGui/QTransform:
 
 C:/Qt/6.10.2/mingw_64/include/QtGui/qaction.h:
 
+C:/Qt/6.10.2/mingw_64/include/QtWidgets/qinputdialog.h:
+
 C:/Qt/6.10.2/mingw_64/include/QtGui/qbitmap.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/QHBoxLayout:
@@ -6485,9 +6496,9 @@ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QPushButton:
 
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/QStackedWidget:
 
-C:/Qt/6.10.2/mingw_64/include/QtWidgets/QVBoxLayout:
-
 C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/journey.hpp:
+
+C:/Qt/6.10.2/mingw_64/include/QtWidgets/QVBoxLayout:
 
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/QWidget:
 
@@ -6504,6 +6515,8 @@ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qwidget.h:
 C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/screens.hpp:
 
 C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/ui/widgets.hpp:
+
+C:/Qt/6.10.2/mingw_64/include/QtCore/QCoreApplication:
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/QDateTime:
 

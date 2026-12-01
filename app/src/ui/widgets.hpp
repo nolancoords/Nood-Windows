@@ -15,7 +15,8 @@ QPushButton* button(const QString& value, const char* role, std::function<void()
 QPushButton* row(const QString& label, const QString& detail = {}, std::function<void()> onClick = {});
 
 // A centred column, optionally scrollable. Add content to the returned layout.
-QWidget* page(QVBoxLayout*& body, bool scroll = false, QHBoxLayout** topBar = nullptr);
+QWidget* page(QVBoxLayout*& body, bool scroll = false, QHBoxLayout** topBar = nullptr,
+              QHBoxLayout** footer = nullptr);
 
 // The ring with a big value and a caption inside. Clickable for the prayer rope.
 class Ring : public QWidget {

@@ -5,9 +5,11 @@
 #include <QLineEdit>
 #include <QLocale>
 #include <QDesktopServices>
+#include <QInputDialog>
 #include <QMessageBox>
 #include <QTimer>
 #include <QUrl>
+#include <QCoreApplication>
 
 namespace screens {
 namespace {
@@ -23,7 +25,12 @@ QString longDate(const QDate& date) {
 
 QWidget* home(MainWindow& nav, bool accessLost) {
     QVBoxLayout* body;
+#ifdef NOOD_DEV_TOOLS
+    QHBoxLayout* footer;
+    auto* screen = ui::page(body, false, nullptr, &footer);
+#else
     auto* screen = ui::page(body);
+#endif
 
     if (accessLost) {
         auto* card = new QFrame;
@@ -71,6 +78,28 @@ QWidget* home(MainWindow& nav, bool accessLost) {
     });
     body->addStretch();
     body->addWidget(search);
+#ifdef NOOD_DEV_TOOLS
+    auto* devEscape = ui::button("dev", "flat", [screen] {
+        bool accepted = false;
+        const QString password = QInputDialog::getText(
+            screen, "Developer testing escape", "Password:", QLineEdit::Password, {}, &accepted);
+        if (!accepted) return;
+        if (password != "1234") {
+            QMessageBox::warning(screen, "Incorrect password", "The developer password was not accepted.");
+            return;
+        }
+        if (!journey::completeForTesting()) {
+            QMessageBox::critical(screen, "Could not save", "The test streak could not be saved.");
+            return;
+        }
+        QCoreApplication::quit();
+    });
+    devEscape->setFixedSize(36, 28);
+    devEscape->setAccessibleName("Developer testing escape");
+    devEscape->setToolTip("Developer testing escape");
+    footer->addStretch();
+    footer->addWidget(devEscape);
+#endif
     //icons->addStretch();
     //icons->addStretch();
     //body->addWidget(dock);

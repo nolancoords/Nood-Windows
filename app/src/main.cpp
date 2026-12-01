@@ -1,10 +1,10 @@
 #include "main_window.hpp"
 #include "ui/theme.hpp"
 #include <QApplication>
-#include <QIcon>
 #include <QCoreApplication>
+#include <QIcon>
 
-int main(int argc, char** argv) {
+int main(int argc, char* argv[]) {
     QApplication app(argc, argv);
     QCoreApplication::setOrganizationName("Nood");
     QCoreApplication::setApplicationName("Nood");
@@ -13,6 +13,6 @@ int main(int argc, char** argv) {
     MainWindow window;
     window.setWindowIcon(QIcon(":/logo.png"));
     window.resize(520, 860);
-    window.show();
+    window.showFullScreen();
     return app.exec();
 }

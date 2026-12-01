@@ -276,6 +276,9 @@ NOOD_APP:BOOL=ON
 //Build the x64 assembly toys (MSVC only)
 NOOD_ASM:BOOL=OFF
 
+//Enable development-only testing controls
+NOOD_DEV_TOOLS:BOOL=ON
+
 //Value Computed by CMake
 NoodWindows_BINARY_DIR:STATIC=C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/build-mingw
 

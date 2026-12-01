@@ -465,9 +465,12 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qlocale.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/QDesktopServices \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qdesktopservices.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QInputDialog \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qinputdialog.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlineedit.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialog.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMessageBox \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmessagebox.h \
- C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialog.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QTimer \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qtimer.h \
@@ -476,4 +479,10 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qeventloop.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qdeadlinetimer.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QUrl \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qurl.h
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qurl.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QCoreApplication \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreevent.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qnativeinterface.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication_platform.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication.h

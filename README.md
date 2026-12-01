@@ -21,5 +21,6 @@
     ctest --test-dir build -C Debug
 
 Add -DNOOD_APP=ON (needs Qt 6) or -DNOOD_ASM=ON (needs MSVC, x64).
+For the development-only password escape and streak shortcut, also pass -DNOOD_DEV_TOOLS=ON.
 
 Dependencies point one way: app -> ipc <- service -> core.

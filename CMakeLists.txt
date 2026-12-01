@@ -4,6 +4,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 option(NOOD_APP "Build the Qt desktop app" OFF)
+option(NOOD_DEV_TOOLS "Enable development-only testing controls" OFF)
 option(NOOD_ASM "Build the x64 assembly toys (MSVC only)" OFF)
 
 enable_testing()

@@ -16,6 +16,15 @@ inline void start() {
     if (!s.contains("start")) s.setValue("start", QDateTime::currentSecsSinceEpoch());
 }
 
+#ifdef NOOD_DEV_TOOLS
+inline bool completeForTesting() {
+    QSettings s("Nood", "Nood");
+    s.setValue("start", QDateTime::currentSecsSinceEpoch() - kDays * kDay);
+    s.sync();
+    return s.status() == QSettings::NoError;
+}
+#endif
+
 inline qint64 elapsed() {
     const qint64 now = QDateTime::currentSecsSinceEpoch();
     const qint64 began = QSettings("Nood", "Nood").value("start", now).toLongLong();

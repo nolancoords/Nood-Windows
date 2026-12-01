@@ -43,11 +43,11 @@ QPushButton* row(const QString& label, const QString& detail, std::function<void
     return b;
 }
 
-QWidget* page(QVBoxLayout*& body, bool scroll, QHBoxLayout** topBar) {
+QWidget* page(QVBoxLayout*& body, bool scroll, QHBoxLayout** topBar, QHBoxLayout** footer) {
     auto* outer = new QWidget;
     auto* layout = new QVBoxLayout(outer);
     layout->setContentsMargins(24, 12, 24, 20);
-    layout->setSpacing(topBar ? 10 : 0);
+    layout->setSpacing(topBar || footer ? 10 : 0);
     if (topBar) {
         *topBar = new QHBoxLayout;
         layout->addLayout(*topBar);
@@ -75,6 +75,10 @@ QWidget* page(QVBoxLayout*& body, bool scroll, QHBoxLayout** topBar) {
     across->addWidget(content, 100);
     across->addStretch();
     layout->addLayout(across, 1);
+    if (footer) {
+        *footer = new QHBoxLayout;
+        layout->addLayout(*footer);
+    }
     return outer;
 }
 
