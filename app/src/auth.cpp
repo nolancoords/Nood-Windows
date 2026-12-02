@@ -1,5 +1,7 @@
 #include "auth.hpp"
 #include <QByteArray>
+#include <QCoreApplication>
+#include <QFile>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QNetworkAccessManager>
@@ -9,13 +11,35 @@
 #include <QUrl>
 
 #ifdef Q_OS_WIN
+#ifndef NOMINMAX
 #define NOMINMAX
+#endif
 #include <windows.h>
 #include <wincred.h>
 #endif
 
 namespace auth {
 namespace {
+
+QString serverFromConfig() {
+    QFile file(QCoreApplication::applicationDirPath() + "/nood.env");
+    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) return {};
+    while (!file.atEnd()) {
+        QString line = QString::fromUtf8(file.readLine()).trimmed();
+        if (line.startsWith(QChar(0xFEFF))) line.remove(0, 1);
+        if (line.isEmpty() || line.startsWith('#') || !line.startsWith("NOOD_SERVER=")) {
+            continue;
+        }
+        QString value = line.mid(QStringLiteral("NOOD_SERVER=").size()).trimmed();
+        if (value.size() >= 2 &&
+            ((value.front() == '"' && value.back() == '"') ||
+             (value.front() == '\'' && value.back() == '\''))) {
+            value = value.mid(1, value.size() - 2);
+        }
+        return value;
+    }
+    return {};
+}
 
 // ---------- session token storage ----------
 // Windows: Credential Manager. Elsewhere (dev builds): QSettings.
@@ -56,7 +80,15 @@ void clearToken() { QSettings().remove("auth/token"); }
 QString serverUrl() {
     const QString fromEnv = qEnvironmentVariable("NOOD_SERVER");
     if (!fromEnv.isEmpty()) return fromEnv;
-    return QSettings().value("auth/server", "http://127.0.0.1:8000").toString();
+    const QString fromConfig = serverFromConfig();
+    if (!fromConfig.isEmpty()) return fromConfig;
+    const QString configured = QSettings().value("auth/server").toString();
+    if (!configured.isEmpty()) return configured;
+#ifdef NOOD_DEV_TOOLS
+    return "http://127.0.0.1:8000";
+#else
+    return {};
+#endif
 }
 
 QNetworkAccessManager& net() {
@@ -68,7 +100,9 @@ using Handler = std::function<void(int status, const QJsonObject& body)>;
 
 void send(const char* verb, const QString& path, const QJsonObject& body, const QString& token,
           QObject* ctx, Handler handler) {
-    QNetworkRequest req(QUrl(serverUrl() + path));
+    QString baseUrl = serverUrl();
+    while (baseUrl.endsWith('/')) baseUrl.chop(1);
+    QNetworkRequest req(QUrl(baseUrl + path));
     req.setTransferTimeout(10000);
     req.setHeader(QNetworkRequest::ContentTypeHeader, "application/json");
     if (!token.isEmpty()) req.setRawHeader("Authorization", "Bearer " + token.toUtf8());

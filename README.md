@@ -1,19 +1,32 @@
-# Nood for Windows (starter)
+# Nood for Windows
 
     core/          Plain C++20. Clock, rules, domains. No Windows or Qt.
       include/nood/  public headers
       src/           implementation
       tests/         tests with fake clocks
-    service/       Runs as SYSTEM. The only part that enforces anything.
-      src/enforce/   Edge policy, app control
+    service/       Windows service prototype
     app/           Qt interface. Asks; never decides.
-    ipc/           Messages between app and service.
-    asm/           Optional x64 toys. Not part of the lock.
-    firmware/      Later: dongle (startup code / signing loop could use assembly)
-    experiments/   UEFI toy (entry stubs could use assembly). VM only.
-    scripts/       install and recovery
-    docs/          notes and test checklist
+    installer/     Per-user Windows installer definition
 
-## Build
+## Run a release build
 
-    run nood.exe
+Install the `NoodSetup.exe` asset from the latest GitHub Release. It installs Nood
+for the current Windows user and creates Start menu and desktop shortcuts. The
+launcher checks GitHub Releases at startup and offers to install a newer version.
+Pull requests to `main` and pushes to `main` build/test the installer and upload
+it as a workflow artifact. Pushing a version tag such as `v0.1.0` additionally
+publishes it as a GitHub Release.
+
+The hosted authentication API is not deployed yet. Before signing in, edit
+`nood.env` in the Nood install directory and set `NOOD_SERVER` to the API base
+URL. The app can still be opened to test its UI before the service is available.
+For local backend testing, set it to `http://127.0.0.1:8000` and start the
+development server separately.
+
+## Build locally
+
+Configure CMake with `NOOD_APP=ON`, Qt 6 Widgets and Network, and
+`NOOD_DEV_TOOLS=ON` for local testing. Build the `nood_app`,
+`nood_launcher` (output file `nood.exe`), and
+`nood_update` targets. The local launcher is built with a default version of
+`0.1.0`; a release workflow supplies the version from its Git tag.

@@ -1084,12 +1084,16 @@ app/CMakeFiles/nood_ui.dir/src/book.cpp.obj: C:/Users/Nolan/Documents/nood-windo
   C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/book.hpp
 
 app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/main_window.cpp \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/QCoreApplication \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/QDateTime \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QList \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QObject \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QRect \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/QSettings \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QSize \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QSizeF \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QString \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/QTimer \
   C:/Qt/6.10.2/mingw_64/include/QtCore/q17memory.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/q20functional.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/q20iterator.h \
@@ -1115,6 +1119,7 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: C:/Users/Nolan/Documents/noo
   C:/Qt/6.10.2/mingw_64/include/QtCore/qbytearrayalgorithms.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qbytearraylist.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qbytearrayview.h \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/qcalendar.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qchar.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qcheckedint_impl.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qcompare.h \
@@ -1132,6 +1137,7 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: C:/Users/Nolan/Documents/noo
   C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreevent.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qdarwinhelpers.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qdatastream.h \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/qdatetime.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qdeadlinetimer.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qdebug.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qendian.h \
@@ -1179,6 +1185,7 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: C:/Users/Nolan/Documents/noo
   C:/Qt/6.10.2/mingw_64/include/QtCore/qscopedpointer.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qscopeguard.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qset.h \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/qsettings.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qshareddata.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qshareddata_impl.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qsharedpointer.h \
@@ -1211,6 +1218,7 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: C:/Users/Nolan/Documents/noo
   C:/Qt/6.10.2/mingw_64/include/QtCore/qtenvironmentvariables.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qtextstream.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qtformat_impl.h \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/qtimer.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qtmetamacros.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qtnoop.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/qtpreprocessorsupport.h \
@@ -1271,17 +1279,21 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: C:/Users/Nolan/Documents/noo
   C:/Qt/6.10.2/mingw_64/include/QtGui/qwindowdefs_win.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/QHBoxLayout \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/QLabel \
+  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMessageBox \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/QPushButton \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/QStackedWidget \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/QVBoxLayout \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/QWidget \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qabstractbutton.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qboxlayout.h \
+  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialog.h \
+  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qframe.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qgridlayout.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlabel.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlayout.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlayoutitem.h \
+  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmessagebox.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qpushbutton.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qsizepolicy.h \
   C:/Qt/6.10.2/mingw_64/include/QtWidgets/qstackedwidget.h \
@@ -1555,6 +1567,7 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: C:/Users/Nolan/Documents/noo
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wctype.h \
   C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/ui/widgets.hpp \
   C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/auth.hpp \
+  C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/journey.hpp \
   C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/main_window.hpp \
   C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/screens.hpp
 
@@ -9043,6 +9056,8 @@ C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/filesyste
 
 C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/main_window.cpp:
 
+C:/Qt/6.10.2/mingw_64/include/QtCore/QCoreApplication:
+
 C:/Qt/6.10.2/mingw_64/include/QtCore/QSize:
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/qabstracteventdispatcher.h:
@@ -9133,6 +9148,8 @@ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qabstractbutton.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/qboxlayout.h:
 
+C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialog.h:
+
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/qframe.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlayout.h:
@@ -9171,15 +9188,11 @@ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qtextedit.h:
 
 C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/core/include/nood/checkin.hpp:
 
-C:/Qt/6.10.2/mingw_64/include/QtCore/QCoreApplication:
-
 C:/Qt/6.10.2/mingw_64/include/QtGui/QDesktopServices:
 
 C:/Qt/6.10.2/mingw_64/include/QtGui/qdesktopservices.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/QInputDialog:
-
-C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialog.h:
 
 C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/library.cpp:
 

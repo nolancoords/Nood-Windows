@@ -12,13 +12,15 @@ add_library(nood_ui STATIC
   src/screens/reader.cpp
   src/screens/prayer.cpp
   src/screens/prayers.cpp
-  src/screens/checkin.cpp
   src/screens/notes.cpp
   src/book.cpp
   src/scripture.cpp
   src/screens/widgets_preview.cpp)
 target_include_directories(nood_ui PUBLIC src)
 target_link_libraries(nood_ui PUBLIC Qt6::Widgets Qt6::Network nood_core)
+if(MSVC)
+  target_compile_options(nood_ui PUBLIC /Zc:__cplusplus)
+endif()
 if(WIN32)
   target_link_libraries(nood_ui PUBLIC advapi32)  # Credential Manager (CredWrite/CredRead)
 endif()
