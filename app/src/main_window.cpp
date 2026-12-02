@@ -1,9 +1,12 @@
 #include "main_window.hpp"
+#include "auth.hpp"
 #include "screens/screens.hpp"
 #include <QKeyEvent>
 
 MainWindow::MainWindow() {
     setWindowTitle("Nood");
+    // Sign-in gate: no saved session means the app opens on the sign-in screen.
+    if (!auth::signedIn()) history_ = {{Screen::SignIn, {}}};
     render();
 }
 
@@ -13,8 +16,15 @@ void MainWindow::open(Screen screen, const QString& key) {
     render();
 }
 
+void MainWindow::start(Screen screen, const QString& key) {
+    history_.clear();
+    history_.emplace_back(screen, key);
+    render();
+}
+
 void MainWindow::back() {
-    if (history_.size() > 1) history_.pop_back();
+    if (history_.size() <= 1) return;  // nothing to go back to; keeps typed text on the root screen
+    history_.pop_back();
     render();
 }
 
@@ -33,10 +43,15 @@ void MainWindow::keyPressEvent(QKeyEvent* e) {
 
 QWidget* MainWindow::build(Screen screen, const QString& key) {
     switch (screen) {
+        case Screen::SignIn:     return screens::signIn(*this);
+        case Screen::VerifyCode: return screens::verifyCode(*this, key);
         case Screen::Setup:      return screens::setup(*this);
         case Screen::Home:       return screens::home(*this, accessLost_);
+        case Screen::CheckIn:    return screens::checkIn(*this);
         case Screen::Library:    return screens::library(*this);
-        case Screen::John3:      return screens::john3(*this);
+        case Screen::Bible:      return screens::bible(*this);
+        case Screen::BibleBook:  return screens::bibleBook(*this, key);
+        case Screen::BibleChapter: return screens::bibleChapter(*this, key);
         case Screen::PrayerText: return screens::prayerText(*this, key);
         case Screen::Prayers:    return screens::prayers(*this);
         case Screen::PrayerRope: return screens::prayerRope(*this);

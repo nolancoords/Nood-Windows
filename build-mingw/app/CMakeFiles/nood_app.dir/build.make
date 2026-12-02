@@ -69,6 +69,7 @@ include app/CMakeFiles/nood_app.dir/progress.make
 include app/CMakeFiles/nood_app.dir/flags.make
 
 app/.qt/rcc/qrc_book.cpp: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/resources/prayer-book.txt
+app/.qt/rcc/qrc_book.cpp: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/resources/scripture.txt
 app/.qt/rcc/qrc_book.cpp: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/resources/logo.png
 app/.qt/rcc/qrc_book.cpp: app/.qt/rcc/book.qrc
 app/.qt/rcc/qrc_book.cpp: C:/Qt/6.10.2/mingw_64/bin/rcc.exe
@@ -122,8 +123,10 @@ app/nood_app.exe: app/CMakeFiles/nood_app.dir/build.make
 app/nood_app.exe: app/libnood_ui.a
 app/nood_app.exe: C:/Qt/6.10.2/mingw_64/lib/libQt6Widgets.a
 app/nood_app.exe: C:/Qt/6.10.2/mingw_64/lib/libQt6Gui.a
+app/nood_app.exe: C:/Qt/6.10.2/mingw_64/lib/libQt6Network.a
 app/nood_app.exe: C:/Qt/6.10.2/mingw_64/lib/libQt6Core.a
 app/nood_app.exe: C:/Qt/6.10.2/mingw_64/lib/libQt6EntryPoint.a
+app/nood_app.exe: core/libnood_core.a
 app/nood_app.exe: app/CMakeFiles/nood_app.dir/linkLibs.rsp
 app/nood_app.exe: app/CMakeFiles/nood_app.dir/objects1.rsp
 app/nood_app.exe: app/CMakeFiles/nood_app.dir/link.txt

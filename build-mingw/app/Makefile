@@ -191,6 +191,30 @@ nood_app_other_files/fast:
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_app.dir\build.make app/CMakeFiles/nood_app.dir/.qt/rcc/qrc_book.cpp.s
 .PHONY : .qt/rcc/qrc_book.cpp.s
 
+src/auth.obj: src/auth.cpp.obj
+.PHONY : src/auth.obj
+
+# target to build an object file
+src/auth.cpp.obj:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/auth.cpp.obj
+.PHONY : src/auth.cpp.obj
+
+src/auth.i: src/auth.cpp.i
+.PHONY : src/auth.i
+
+# target to preprocess a source file
+src/auth.cpp.i:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/auth.cpp.i
+.PHONY : src/auth.cpp.i
+
+src/auth.s: src/auth.cpp.s
+.PHONY : src/auth.s
+
+# target to generate assembly for a file
+src/auth.cpp.s:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/auth.cpp.s
+.PHONY : src/auth.cpp.s
+
 src/book.obj: src/book.cpp.obj
 .PHONY : src/book.obj
 
@@ -262,6 +286,30 @@ src/main_window.s: src/main_window.cpp.s
 src/main_window.cpp.s:
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/main_window.cpp.s
 .PHONY : src/main_window.cpp.s
+
+src/screens/checkin.obj: src/screens/checkin.cpp.obj
+.PHONY : src/screens/checkin.obj
+
+# target to build an object file
+src/screens/checkin.cpp.obj:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.obj
+.PHONY : src/screens/checkin.cpp.obj
+
+src/screens/checkin.i: src/screens/checkin.cpp.i
+.PHONY : src/screens/checkin.i
+
+# target to preprocess a source file
+src/screens/checkin.cpp.i:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.i
+.PHONY : src/screens/checkin.cpp.i
+
+src/screens/checkin.s: src/screens/checkin.cpp.s
+.PHONY : src/screens/checkin.s
+
+# target to generate assembly for a file
+src/screens/checkin.cpp.s:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.s
+.PHONY : src/screens/checkin.cpp.s
 
 src/screens/home.obj: src/screens/home.cpp.obj
 .PHONY : src/screens/home.obj
@@ -431,6 +479,30 @@ src/screens/setup.cpp.s:
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/screens/setup.cpp.s
 .PHONY : src/screens/setup.cpp.s
 
+src/screens/signin.obj: src/screens/signin.cpp.obj
+.PHONY : src/screens/signin.obj
+
+# target to build an object file
+src/screens/signin.cpp.obj:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.obj
+.PHONY : src/screens/signin.cpp.obj
+
+src/screens/signin.i: src/screens/signin.cpp.i
+.PHONY : src/screens/signin.i
+
+# target to preprocess a source file
+src/screens/signin.cpp.i:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.i
+.PHONY : src/screens/signin.cpp.i
+
+src/screens/signin.s: src/screens/signin.cpp.s
+.PHONY : src/screens/signin.s
+
+# target to generate assembly for a file
+src/screens/signin.cpp.s:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.s
+.PHONY : src/screens/signin.cpp.s
+
 src/screens/widgets_preview.obj: src/screens/widgets_preview.cpp.obj
 .PHONY : src/screens/widgets_preview.obj
 
@@ -454,6 +526,30 @@ src/screens/widgets_preview.s: src/screens/widgets_preview.cpp.s
 src/screens/widgets_preview.cpp.s:
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.s
 .PHONY : src/screens/widgets_preview.cpp.s
+
+src/scripture.obj: src/scripture.cpp.obj
+.PHONY : src/scripture.obj
+
+# target to build an object file
+src/scripture.cpp.obj:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/scripture.cpp.obj
+.PHONY : src/scripture.cpp.obj
+
+src/scripture.i: src/scripture.cpp.i
+.PHONY : src/scripture.i
+
+# target to preprocess a source file
+src/scripture.cpp.i:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/scripture.cpp.i
+.PHONY : src/scripture.cpp.i
+
+src/scripture.s: src/scripture.cpp.s
+.PHONY : src/scripture.s
+
+# target to generate assembly for a file
+src/scripture.cpp.s:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/src/scripture.cpp.s
+.PHONY : src/scripture.cpp.s
 
 src/ui/theme.obj: src/ui/theme.cpp.obj
 .PHONY : src/ui/theme.obj
@@ -518,6 +614,9 @@ help:
 	@echo ... .qt/rcc/qrc_book.obj
 	@echo ... .qt/rcc/qrc_book.i
 	@echo ... .qt/rcc/qrc_book.s
+	@echo ... src/auth.obj
+	@echo ... src/auth.i
+	@echo ... src/auth.s
 	@echo ... src/book.obj
 	@echo ... src/book.i
 	@echo ... src/book.s
@@ -527,6 +626,9 @@ help:
 	@echo ... src/main_window.obj
 	@echo ... src/main_window.i
 	@echo ... src/main_window.s
+	@echo ... src/screens/checkin.obj
+	@echo ... src/screens/checkin.i
+	@echo ... src/screens/checkin.s
 	@echo ... src/screens/home.obj
 	@echo ... src/screens/home.i
 	@echo ... src/screens/home.s
@@ -548,9 +650,15 @@ help:
 	@echo ... src/screens/setup.obj
 	@echo ... src/screens/setup.i
 	@echo ... src/screens/setup.s
+	@echo ... src/screens/signin.obj
+	@echo ... src/screens/signin.i
+	@echo ... src/screens/signin.s
 	@echo ... src/screens/widgets_preview.obj
 	@echo ... src/screens/widgets_preview.i
 	@echo ... src/screens/widgets_preview.s
+	@echo ... src/scripture.obj
+	@echo ... src/scripture.i
+	@echo ... src/scripture.s
 	@echo ... src/ui/theme.obj
 	@echo ... src/ui/theme.i
 	@echo ... src/ui/theme.s

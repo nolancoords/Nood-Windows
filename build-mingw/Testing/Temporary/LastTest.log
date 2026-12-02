@@ -1,0 +1,19 @@
+Start testing: Dec 02 13:44 Eastern Standard Time
+----------------------------------------------------------
+1/1 Testing: core_tests
+1/1 Test: core_tests
+Command: "C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/build-mingw/core/core_tests.exe"
+Directory: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/build-mingw/core
+"core_tests" start time: Dec 02 13:44 Eastern Standard Time
+Output:
+----------------------------------------------------------
+core tests passed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"core_tests" end time: Dec 02 13:44 Eastern Standard Time
+"core_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 02 13:44 Eastern Standard Time

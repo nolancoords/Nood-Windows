@@ -86,17 +86,34 @@ core/CMakeFiles/nood_core.dir/src/trusted_clock.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nood_core.dir/src/trusted_clock.cpp.s"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\core && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\core\src\trusted_clock.cpp -o CMakeFiles\nood_core.dir\src\trusted_clock.cpp.s
 
+core/CMakeFiles/nood_core.dir/src/checkin.cpp.obj: core/CMakeFiles/nood_core.dir/flags.make
+core/CMakeFiles/nood_core.dir/src/checkin.cpp.obj: core/CMakeFiles/nood_core.dir/includes_CXX.rsp
+core/CMakeFiles/nood_core.dir/src/checkin.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/core/src/checkin.cpp
+core/CMakeFiles/nood_core.dir/src/checkin.cpp.obj: core/CMakeFiles/nood_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object core/CMakeFiles/nood_core.dir/src/checkin.cpp.obj"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\core && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT core/CMakeFiles/nood_core.dir/src/checkin.cpp.obj -MF CMakeFiles\nood_core.dir\src\checkin.cpp.obj.d -o CMakeFiles\nood_core.dir\src\checkin.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\core\src\checkin.cpp
+
+core/CMakeFiles/nood_core.dir/src/checkin.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nood_core.dir/src/checkin.cpp.i"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\core && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\core\src\checkin.cpp > CMakeFiles\nood_core.dir\src\checkin.cpp.i
+
+core/CMakeFiles/nood_core.dir/src/checkin.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nood_core.dir/src/checkin.cpp.s"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\core && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\core\src\checkin.cpp -o CMakeFiles\nood_core.dir\src\checkin.cpp.s
+
 # Object files for target nood_core
 nood_core_OBJECTS = \
-"CMakeFiles/nood_core.dir/src/trusted_clock.cpp.obj"
+"CMakeFiles/nood_core.dir/src/trusted_clock.cpp.obj" \
+"CMakeFiles/nood_core.dir/src/checkin.cpp.obj"
 
 # External object files for target nood_core
 nood_core_EXTERNAL_OBJECTS =
 
 core/libnood_core.a: core/CMakeFiles/nood_core.dir/src/trusted_clock.cpp.obj
+core/libnood_core.a: core/CMakeFiles/nood_core.dir/src/checkin.cpp.obj
 core/libnood_core.a: core/CMakeFiles/nood_core.dir/build.make
 core/libnood_core.a: core/CMakeFiles/nood_core.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libnood_core.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX static library libnood_core.a"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\core && $(CMAKE_COMMAND) -P CMakeFiles\nood_core.dir\cmake_clean_target.cmake
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\core && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\nood_core.dir\link.txt --verbose=$(VERBOSE)
 

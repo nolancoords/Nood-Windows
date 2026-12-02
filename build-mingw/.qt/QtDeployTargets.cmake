@@ -10,4 +10,4 @@ set(__QT_DEPLOY_TARGET_nood_ui_FILE C:/Users/Nolan/Documents/nood-windows-starte
 set(__QT_DEPLOY_TARGET_nood_ui_TYPE STATIC_LIBRARY)
 set(__QT_DEPLOY_TARGET_nood_app_FILE C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/build-mingw/app/nood_app.exe)
 set(__QT_DEPLOY_TARGET_nood_app_TYPE EXECUTABLE)
-set(__QT_DEPLOY_TARGET_nood_app_RUNTIME_DLLS C:/Qt/6.10.2/mingw_64/bin/Qt6Widgets.dll;C:/Qt/6.10.2/mingw_64/bin/Qt6Gui.dll;C:/Qt/6.10.2/mingw_64/bin/Qt6Core.dll)
+set(__QT_DEPLOY_TARGET_nood_app_RUNTIME_DLLS C:/Qt/6.10.2/mingw_64/bin/Qt6Widgets.dll;C:/Qt/6.10.2/mingw_64/bin/Qt6Gui.dll;C:/Qt/6.10.2/mingw_64/bin/Qt6Network.dll;C:/Qt/6.10.2/mingw_64/bin/Qt6Core.dll)

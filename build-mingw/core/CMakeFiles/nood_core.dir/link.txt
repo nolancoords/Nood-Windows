@@ -1,2 +1,2 @@
-C:\Qt\Tools\mingw1310_64\bin\ar.exe qc libnood_core.a CMakeFiles/nood_core.dir/src/trusted_clock.cpp.obj
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc libnood_core.a CMakeFiles/nood_core.dir/src/trusted_clock.cpp.obj CMakeFiles/nood_core.dir/src/checkin.cpp.obj
 C:\Qt\Tools\mingw1310_64\bin\ranlib.exe libnood_core.a

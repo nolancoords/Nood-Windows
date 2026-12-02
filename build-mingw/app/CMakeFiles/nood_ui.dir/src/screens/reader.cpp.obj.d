@@ -447,4 +447,17 @@ app/CMakeFiles/nood_ui.dir/src/screens/reader.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qiodevice.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qtextdocument.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qurl.h \
- C:/Qt/6.10.2/mingw_64/include/QtWidgets/QVBoxLayout
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QVBoxLayout \
+ C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/scripture.hpp \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QMap \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qmap.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QStringList \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qstringlist.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QVector \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qvector.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QLineEdit \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlineedit.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qtextcursor.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qtextformat.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qpen.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qtextoption.h

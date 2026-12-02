@@ -60,6 +60,7 @@ QWidget* home(MainWindow& nav, bool accessLost) {
     body->addSpacing(12);
 
     std::vector<QPushButton*> apps = {
+        ui::row("Daily check-in", {}, [&nav] { nav.open(Screen::CheckIn); }),
         ui::row("Library", {}, [&nav] { nav.open(Screen::Library); }),
         ui::row("Prayer", {}, [&nav] { nav.open(Screen::PrayerRope); }),
         ui::row("Calendar"), ui::row("Maps"),

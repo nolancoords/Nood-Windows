@@ -6,10 +6,16 @@
 #include <QVBoxLayout>
 
 namespace screens {
+QWidget* signIn(MainWindow& nav);
+QWidget* verifyCode(MainWindow& nav, const QString& email);
 QWidget* setup(MainWindow& nav);
 QWidget* home(MainWindow& nav, bool accessLost);
+QWidget* checkIn(MainWindow& nav);
+QWidget* checkIn(MainWindow& nav);
 QWidget* library(MainWindow& nav);
-QWidget* john3(MainWindow& nav);
+QWidget* bible(MainWindow& nav);
+QWidget* bibleBook(MainWindow& nav, const QString& id);
+QWidget* bibleChapter(MainWindow& nav, const QString& reference);
 QWidget* prayers(MainWindow& nav);
 QWidget* prayerText(MainWindow& nav, const QString& key);
 QWidget* prayerRope(MainWindow& nav);

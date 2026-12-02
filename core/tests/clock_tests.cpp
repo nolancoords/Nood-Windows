@@ -1,4 +1,5 @@
 #include "nood/trusted_clock.hpp"
+#include "nood/checkin.hpp"
 #include <cstdio>
 #include <cstdlib>
 
@@ -20,6 +21,22 @@ int main() {
         TrustedClock c({100000, 10, "a"});
         c.observe({0, 30, "b"});
         CHECK(c.elapsed() == 30);
+    }
+    {
+        nood::DailyCheckinState state;
+        CHECK(nood::dailyCheckin(state, 1, 1000.0, true, nood::CheckinStatus::SomeTemptation,
+                                 1234.0, std::string("rough day")) == nood::CheckinResult::Recorded);
+        CHECK(state.history.size() == 1);
+        CHECK(state.history.front().journey_day == 1);
+        CHECK(state.history.front().note == std::optional<std::string>("rough day"));
+        CHECK(nood::dailyCheckin(state, 1, 1000.0, true, nood::CheckinStatus::NoTemptation) ==
+              nood::CheckinResult::AlreadyCheckedIn);
+        CHECK(nood::dailyCheckin(state, 1, 2000.0, true, nood::CheckinStatus::Fallen) ==
+              nood::CheckinResult::Recorded);
+        CHECK(nood::dailyCheckin(state, 2, 1000.0, false, nood::CheckinStatus::Fallen) ==
+              nood::CheckinResult::JourneyNotActive);
+        CHECK(nood::dailyCheckin(state, 2, 1000.0, true, static_cast<nood::CheckinStatus>(255)) ==
+              nood::CheckinResult::InvalidStatus);
     }
     std::puts("core tests passed");
 }

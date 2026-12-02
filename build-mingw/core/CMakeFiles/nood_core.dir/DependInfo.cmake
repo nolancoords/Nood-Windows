@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/core/src/checkin.cpp" "core/CMakeFiles/nood_core.dir/src/checkin.cpp.obj" "gcc" "core/CMakeFiles/nood_core.dir/src/checkin.cpp.obj.d"
   "C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/core/src/trusted_clock.cpp" "core/CMakeFiles/nood_core.dir/src/trusted_clock.cpp.obj" "gcc" "core/CMakeFiles/nood_core.dir/src/trusted_clock.cpp.obj.d"
   )
 

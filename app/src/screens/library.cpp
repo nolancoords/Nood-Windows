@@ -27,26 +27,22 @@ QWidget* library(MainWindow& nav) {
         body->addWidget(rows.back());
     };
 
+    header("Scripture");
+    add("Orthodox Study Bible", "Old and New Testaments",
+        [&nav] { nav.open(Screen::Bible); });
     header(QString("Today · ") + journey::label());
-    add("John 3", {}, [&nav] { nav.open(Screen::John3); });
-    add("Psalm 50", {}, [&nav] { nav.open(Screen::PrayerText, "psalm-50"); });
-    add("Acts 7");
+    add("John 3", {}, [&nav] { nav.open(Screen::BibleChapter, "JHN:3"); });
+    add("Psalm 50", {}, [&nav] { nav.open(Screen::BibleChapter, "PSA:50"); });
+    add("Acts 7", {}, [&nav] { nav.open(Screen::BibleChapter, "ACT:7"); });
     header("Prayers and books");
     add("Prayer Book", "Written for Nood", [&nav] { nav.open(Screen::Prayers); });
     add("Homily 17 on Matthew", "St. John Chrysostom");
-    header("Old Testament");
-    add("Genesis", "50 chapters");
-    add("Exodus", "40 chapters");
-    add("Leviticus", "27 chapters");
-    add("Numbers", "36 chapters");
-    add("Deuteronomy", "34 chapters");
 
     auto* none = ui::text("No matches.", "muted");
     body->addWidget(none);
     none->hide();
     body->addStretch();
 
-    // Filters titles only. Full-text search needs the real library.
     QObject::connect(search, &QLineEdit::textChanged, screen, [rows, headers, none](const QString& q) {
         bool any = false;
         for (auto* r : rows) {

@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/nood_core.dir/src/checkin.cpp.obj"
+  "CMakeFiles/nood_core.dir/src/checkin.cpp.obj.d"
   "CMakeFiles/nood_core.dir/src/trusted_clock.cpp.obj"
   "CMakeFiles/nood_core.dir/src/trusted_clock.cpp.obj.d"
   "libnood_core.a"

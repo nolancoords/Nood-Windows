@@ -13,7 +13,19 @@ constexpr qint64 kDay = 86400;
 // Records the start once. Running setup again does not reset it.
 inline void start() {
     QSettings s("Nood", "Nood");
-    if (!s.contains("start")) s.setValue("start", QDateTime::currentSecsSinceEpoch());
+    if (!s.contains("start")) {
+        s.setValue("start", QDateTime::currentSecsSinceEpoch());
+        s.setValue("days_reset", false);
+    }
+}
+
+inline void resetAfterFall(QSettings& settings) {
+    settings.setValue("start", QDateTime::currentSecsSinceEpoch());
+    settings.setValue("days_reset", true);
+}
+
+inline qint64 startedAt() {
+    return QSettings("Nood", "Nood").value("start", QDateTime::currentSecsSinceEpoch()).toLongLong();
 }
 
 #ifdef NOOD_DEV_TOOLS
@@ -27,11 +39,15 @@ inline bool completeForTesting() {
 
 inline qint64 elapsed() {
     const qint64 now = QDateTime::currentSecsSinceEpoch();
-    const qint64 began = QSettings("Nood", "Nood").value("start", now).toLongLong();
+    const qint64 began = startedAt();
     return std::clamp<qint64>(now - began, 0, kDays * kDay);
 }
 
-inline int day() { return static_cast<int>(std::min<qint64>(kDays, elapsed() / kDay + 1)); }
+inline bool active() { return elapsed() < kDays * kDay; }
+inline int day() {
+    const qint64 offset = QSettings("Nood", "Nood").value("days_reset", false).toBool() ? 0 : 1;
+    return static_cast<int>(std::min<qint64>(kDays, elapsed() / kDay + offset));
+}
 inline double progress() { return double(elapsed()) / (kDays * kDay); }
 inline QString label() { return QString("Day %1 of %2").arg(day()).arg(kDays); }
 

@@ -156,12 +156,12 @@ service/clean: service/CMakeFiles/nood_service.dir/clean
 core/CMakeFiles/nood_core.dir/all:
 	$(MAKE) $(MAKESILENT) -f core\CMakeFiles\nood_core.dir\build.make core/CMakeFiles/nood_core.dir/depend
 	$(MAKE) $(MAKESILENT) -f core\CMakeFiles\nood_core.dir\build.make core/CMakeFiles/nood_core.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=7,8 "Built target nood_core"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=7,8,9 "Built target nood_core"
 .PHONY : core/CMakeFiles/nood_core.dir/all
 
 # Build rule for subdir invocation for target.
 core/CMakeFiles/nood_core.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 3
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 core/CMakeFiles/nood_core.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 0
 .PHONY : core/CMakeFiles/nood_core.dir/rule
@@ -173,7 +173,7 @@ nood_core: core/CMakeFiles/nood_core.dir/rule
 # codegen rule for target.
 core/CMakeFiles/nood_core.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f core\CMakeFiles\nood_core.dir\build.make core/CMakeFiles/nood_core.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=7,8 "Finished codegen for target nood_core"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=7,8,9 "Finished codegen for target nood_core"
 .PHONY : core/CMakeFiles/nood_core.dir/codegen
 
 # clean rule for target.
@@ -193,7 +193,7 @@ core/CMakeFiles/core_tests.dir/all: core/CMakeFiles/nood_core.dir/all
 
 # Build rule for subdir invocation for target.
 core/CMakeFiles/core_tests.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 5
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 core/CMakeFiles/core_tests.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 0
 .PHONY : core/CMakeFiles/core_tests.dir/rule
@@ -220,12 +220,12 @@ core/CMakeFiles/core_tests.dir/clean:
 service/CMakeFiles/nood_service.dir/all: core/CMakeFiles/nood_core.dir/all
 	$(MAKE) $(MAKESILENT) -f service\CMakeFiles\nood_service.dir\build.make service/CMakeFiles/nood_service.dir/depend
 	$(MAKE) $(MAKESILENT) -f service\CMakeFiles\nood_service.dir\build.make service/CMakeFiles/nood_service.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=9,10 "Built target nood_service"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=10,11 "Built target nood_service"
 .PHONY : service/CMakeFiles/nood_service.dir/all
 
 # Build rule for subdir invocation for target.
 service/CMakeFiles/nood_service.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 5
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 service/CMakeFiles/nood_service.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 0
 .PHONY : service/CMakeFiles/nood_service.dir/rule
@@ -237,7 +237,7 @@ nood_service: service/CMakeFiles/nood_service.dir/rule
 # codegen rule for target.
 service/CMakeFiles/nood_service.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f service\CMakeFiles\nood_service.dir\build.make service/CMakeFiles/nood_service.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=9,10 "Finished codegen for target nood_service"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=10,11 "Finished codegen for target nood_service"
 .PHONY : service/CMakeFiles/nood_service.dir/codegen
 
 # clean rule for target.
@@ -249,15 +249,15 @@ service/CMakeFiles/nood_service.dir/clean:
 # Target rules for target app/CMakeFiles/nood_ui.dir
 
 # All Build rule for target.
-app/CMakeFiles/nood_ui.dir/all:
+app/CMakeFiles/nood_ui.dir/all: core/CMakeFiles/nood_core.dir/all
 	$(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/depend
 	$(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=11,12,13,14,15,16,17,18,19,20,21,22,23 "Built target nood_ui"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28 "Built target nood_ui"
 .PHONY : app/CMakeFiles/nood_ui.dir/all
 
 # Build rule for subdir invocation for target.
 app/CMakeFiles/nood_ui.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 13
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 20
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 app/CMakeFiles/nood_ui.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 0
 .PHONY : app/CMakeFiles/nood_ui.dir/rule
@@ -269,7 +269,7 @@ nood_ui: app/CMakeFiles/nood_ui.dir/rule
 # codegen rule for target.
 app/CMakeFiles/nood_ui.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_ui.dir\build.make app/CMakeFiles/nood_ui.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=11,12,13,14,15,16,17,18,19,20,21,22,23 "Finished codegen for target nood_ui"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28 "Finished codegen for target nood_ui"
 .PHONY : app/CMakeFiles/nood_ui.dir/codegen
 
 # clean rule for target.
@@ -281,6 +281,7 @@ app/CMakeFiles/nood_ui.dir/clean:
 # Target rules for target app/CMakeFiles/nood_app.dir
 
 # All Build rule for target.
+app/CMakeFiles/nood_app.dir/all: core/CMakeFiles/nood_core.dir/all
 app/CMakeFiles/nood_app.dir/all: app/CMakeFiles/nood_ui.dir/all
 	$(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_app.dir\build.make app/CMakeFiles/nood_app.dir/depend
 	$(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_app.dir\build.make app/CMakeFiles/nood_app.dir/build
@@ -289,7 +290,7 @@ app/CMakeFiles/nood_app.dir/all: app/CMakeFiles/nood_ui.dir/all
 
 # Build rule for subdir invocation for target.
 app/CMakeFiles/nood_app.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 17
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 24
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 app/CMakeFiles/nood_app.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles 0
 .PHONY : app/CMakeFiles/nood_app.dir/rule

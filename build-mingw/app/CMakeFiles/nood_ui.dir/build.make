@@ -116,11 +116,41 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nood_ui.dir/src/main_window.cpp.s"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\main_window.cpp -o CMakeFiles\nood_ui.dir\src\main_window.cpp.s
 
+app/CMakeFiles/nood_ui.dir/src/auth.cpp.obj: app/CMakeFiles/nood_ui.dir/flags.make
+app/CMakeFiles/nood_ui.dir/src/auth.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
+app/CMakeFiles/nood_ui.dir/src/auth.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/auth.cpp
+app/CMakeFiles/nood_ui.dir/src/auth.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object app/CMakeFiles/nood_ui.dir/src/auth.cpp.obj"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/auth.cpp.obj -MF CMakeFiles\nood_ui.dir\src\auth.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\auth.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\auth.cpp
+
+app/CMakeFiles/nood_ui.dir/src/auth.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nood_ui.dir/src/auth.cpp.i"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\auth.cpp > CMakeFiles\nood_ui.dir\src\auth.cpp.i
+
+app/CMakeFiles/nood_ui.dir/src/auth.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nood_ui.dir/src/auth.cpp.s"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\auth.cpp -o CMakeFiles\nood_ui.dir\src\auth.cpp.s
+
+app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.obj: app/CMakeFiles/nood_ui.dir/flags.make
+app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
+app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/signin.cpp
+app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.obj"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.obj -MF CMakeFiles\nood_ui.dir\src\screens\signin.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\screens\signin.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\signin.cpp
+
+app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nood_ui.dir/src/screens/signin.cpp.i"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\signin.cpp > CMakeFiles\nood_ui.dir\src\screens\signin.cpp.i
+
+app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nood_ui.dir/src/screens/signin.cpp.s"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\signin.cpp -o CMakeFiles\nood_ui.dir\src\screens\signin.cpp.s
+
 app/CMakeFiles/nood_ui.dir/src/screens/setup.cpp.obj: app/CMakeFiles/nood_ui.dir/flags.make
 app/CMakeFiles/nood_ui.dir/src/screens/setup.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
 app/CMakeFiles/nood_ui.dir/src/screens/setup.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/setup.cpp
 app/CMakeFiles/nood_ui.dir/src/screens/setup.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/setup.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/setup.cpp.obj"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/screens/setup.cpp.obj -MF CMakeFiles\nood_ui.dir\src\screens\setup.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\screens\setup.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\setup.cpp
 
 app/CMakeFiles/nood_ui.dir/src/screens/setup.cpp.i: cmake_force
@@ -135,7 +165,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: app/CMakeFiles/nood_ui.dir/
 app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
 app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/home.cpp
 app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj -MF CMakeFiles\nood_ui.dir\src\screens\home.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\screens\home.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\home.cpp
 
 app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.i: cmake_force
@@ -146,11 +176,26 @@ app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nood_ui.dir/src/screens/home.cpp.s"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\home.cpp -o CMakeFiles\nood_ui.dir\src\screens\home.cpp.s
 
+app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.obj: app/CMakeFiles/nood_ui.dir/flags.make
+app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
+app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/checkin.cpp
+app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.obj"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.obj -MF CMakeFiles\nood_ui.dir\src\screens\checkin.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\screens\checkin.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\checkin.cpp
+
+app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.i"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\checkin.cpp > CMakeFiles\nood_ui.dir\src\screens\checkin.cpp.i
+
+app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.s"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\checkin.cpp -o CMakeFiles\nood_ui.dir\src\screens\checkin.cpp.s
+
 app/CMakeFiles/nood_ui.dir/src/screens/library.cpp.obj: app/CMakeFiles/nood_ui.dir/flags.make
 app/CMakeFiles/nood_ui.dir/src/screens/library.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
 app/CMakeFiles/nood_ui.dir/src/screens/library.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/library.cpp
 app/CMakeFiles/nood_ui.dir/src/screens/library.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/library.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/library.cpp.obj"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/screens/library.cpp.obj -MF CMakeFiles\nood_ui.dir\src\screens\library.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\screens\library.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\library.cpp
 
 app/CMakeFiles/nood_ui.dir/src/screens/library.cpp.i: cmake_force
@@ -165,7 +210,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/reader.cpp.obj: app/CMakeFiles/nood_ui.di
 app/CMakeFiles/nood_ui.dir/src/screens/reader.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
 app/CMakeFiles/nood_ui.dir/src/screens/reader.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/reader.cpp
 app/CMakeFiles/nood_ui.dir/src/screens/reader.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/reader.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/reader.cpp.obj"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/screens/reader.cpp.obj -MF CMakeFiles\nood_ui.dir\src\screens\reader.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\screens\reader.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\reader.cpp
 
 app/CMakeFiles/nood_ui.dir/src/screens/reader.cpp.i: cmake_force
@@ -180,7 +225,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/prayer.cpp.obj: app/CMakeFiles/nood_ui.di
 app/CMakeFiles/nood_ui.dir/src/screens/prayer.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
 app/CMakeFiles/nood_ui.dir/src/screens/prayer.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/prayer.cpp
 app/CMakeFiles/nood_ui.dir/src/screens/prayer.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/prayer.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/prayer.cpp.obj"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/screens/prayer.cpp.obj -MF CMakeFiles\nood_ui.dir\src\screens\prayer.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\screens\prayer.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\prayer.cpp
 
 app/CMakeFiles/nood_ui.dir/src/screens/prayer.cpp.i: cmake_force
@@ -195,7 +240,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/prayers.cpp.obj: app/CMakeFiles/nood_ui.d
 app/CMakeFiles/nood_ui.dir/src/screens/prayers.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
 app/CMakeFiles/nood_ui.dir/src/screens/prayers.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/prayers.cpp
 app/CMakeFiles/nood_ui.dir/src/screens/prayers.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/prayers.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/prayers.cpp.obj"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/screens/prayers.cpp.obj -MF CMakeFiles\nood_ui.dir\src\screens\prayers.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\screens\prayers.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\prayers.cpp
 
 app/CMakeFiles/nood_ui.dir/src/screens/prayers.cpp.i: cmake_force
@@ -210,7 +255,7 @@ app/CMakeFiles/nood_ui.dir/src/screens/notes.cpp.obj: app/CMakeFiles/nood_ui.dir
 app/CMakeFiles/nood_ui.dir/src/screens/notes.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
 app/CMakeFiles/nood_ui.dir/src/screens/notes.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/notes.cpp
 app/CMakeFiles/nood_ui.dir/src/screens/notes.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/notes.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/notes.cpp.obj"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/screens/notes.cpp.obj -MF CMakeFiles\nood_ui.dir\src\screens\notes.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\screens\notes.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\notes.cpp
 
 app/CMakeFiles/nood_ui.dir/src/screens/notes.cpp.i: cmake_force
@@ -225,7 +270,7 @@ app/CMakeFiles/nood_ui.dir/src/book.cpp.obj: app/CMakeFiles/nood_ui.dir/flags.ma
 app/CMakeFiles/nood_ui.dir/src/book.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
 app/CMakeFiles/nood_ui.dir/src/book.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/book.cpp
 app/CMakeFiles/nood_ui.dir/src/book.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object app/CMakeFiles/nood_ui.dir/src/book.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object app/CMakeFiles/nood_ui.dir/src/book.cpp.obj"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/book.cpp.obj -MF CMakeFiles\nood_ui.dir\src\book.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\book.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\book.cpp
 
 app/CMakeFiles/nood_ui.dir/src/book.cpp.i: cmake_force
@@ -236,11 +281,26 @@ app/CMakeFiles/nood_ui.dir/src/book.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nood_ui.dir/src/book.cpp.s"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\book.cpp -o CMakeFiles\nood_ui.dir\src\book.cpp.s
 
+app/CMakeFiles/nood_ui.dir/src/scripture.cpp.obj: app/CMakeFiles/nood_ui.dir/flags.make
+app/CMakeFiles/nood_ui.dir/src/scripture.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
+app/CMakeFiles/nood_ui.dir/src/scripture.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/scripture.cpp
+app/CMakeFiles/nood_ui.dir/src/scripture.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object app/CMakeFiles/nood_ui.dir/src/scripture.cpp.obj"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/scripture.cpp.obj -MF CMakeFiles\nood_ui.dir\src\scripture.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\scripture.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\scripture.cpp
+
+app/CMakeFiles/nood_ui.dir/src/scripture.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nood_ui.dir/src/scripture.cpp.i"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\scripture.cpp > CMakeFiles\nood_ui.dir\src\scripture.cpp.i
+
+app/CMakeFiles/nood_ui.dir/src/scripture.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nood_ui.dir/src/scripture.cpp.s"
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\scripture.cpp -o CMakeFiles\nood_ui.dir\src\scripture.cpp.s
+
 app/CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.obj: app/CMakeFiles/nood_ui.dir/flags.make
 app/CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.obj: app/CMakeFiles/nood_ui.dir/includes_CXX.rsp
 app/CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.obj: C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/app/src/screens/widgets_preview.cpp
 app/CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.obj: app/CMakeFiles/nood_ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object app/CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.obj"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT app/CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.obj -MF CMakeFiles\nood_ui.dir\src\screens\widgets_preview.cpp.obj.d -o CMakeFiles\nood_ui.dir\src\screens\widgets_preview.cpp.obj -c C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\screens\widgets_preview.cpp
 
 app/CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.i: cmake_force
@@ -256,14 +316,18 @@ nood_ui_OBJECTS = \
 "CMakeFiles/nood_ui.dir/src/ui/theme.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/ui/widgets.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/main_window.cpp.obj" \
+"CMakeFiles/nood_ui.dir/src/auth.cpp.obj" \
+"CMakeFiles/nood_ui.dir/src/screens/signin.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/screens/setup.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj" \
+"CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/screens/library.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/screens/reader.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/screens/prayer.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/screens/prayers.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/screens/notes.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/book.cpp.obj" \
+"CMakeFiles/nood_ui.dir/src/scripture.cpp.obj" \
 "CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.obj"
 
 # External object files for target nood_ui
@@ -272,18 +336,22 @@ nood_ui_EXTERNAL_OBJECTS =
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/ui/theme.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/ui/widgets.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj
+app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/auth.cpp.obj
+app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/screens/signin.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/screens/setup.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/screens/home.cpp.obj
+app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/screens/checkin.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/screens/library.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/screens/reader.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/screens/prayer.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/screens/prayers.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/screens/notes.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/book.cpp.obj
+app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/scripture.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/src/screens/widgets_preview.cpp.obj
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/build.make
 app/libnood_ui.a: app/CMakeFiles/nood_ui.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Linking CXX static library libnood_ui.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Linking CXX static library libnood_ui.a"
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && $(CMAKE_COMMAND) -P CMakeFiles\nood_ui.dir\cmake_clean_target.cmake
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\app && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\nood_ui.dir\link.txt --verbose=$(VERBOSE)
 

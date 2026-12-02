@@ -153,6 +153,30 @@ core_tests/fast:
 	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f core\CMakeFiles\core_tests.dir\build.make core/CMakeFiles/core_tests.dir/build
 .PHONY : core_tests/fast
 
+src/checkin.obj: src/checkin.cpp.obj
+.PHONY : src/checkin.obj
+
+# target to build an object file
+src/checkin.cpp.obj:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f core\CMakeFiles\nood_core.dir\build.make core/CMakeFiles/nood_core.dir/src/checkin.cpp.obj
+.PHONY : src/checkin.cpp.obj
+
+src/checkin.i: src/checkin.cpp.i
+.PHONY : src/checkin.i
+
+# target to preprocess a source file
+src/checkin.cpp.i:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f core\CMakeFiles\nood_core.dir\build.make core/CMakeFiles/nood_core.dir/src/checkin.cpp.i
+.PHONY : src/checkin.cpp.i
+
+src/checkin.s: src/checkin.cpp.s
+.PHONY : src/checkin.s
+
+# target to generate assembly for a file
+src/checkin.cpp.s:
+	cd /d C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw && $(MAKE) $(MAKESILENT) -f core\CMakeFiles\nood_core.dir\build.make core/CMakeFiles/nood_core.dir/src/checkin.cpp.s
+.PHONY : src/checkin.cpp.s
+
 src/trusted_clock.obj: src/trusted_clock.cpp.obj
 .PHONY : src/trusted_clock.obj
 
@@ -212,6 +236,9 @@ help:
 	@echo ... test
 	@echo ... core_tests
 	@echo ... nood_core
+	@echo ... src/checkin.obj
+	@echo ... src/checkin.i
+	@echo ... src/checkin.s
 	@echo ... src/trusted_clock.obj
 	@echo ... src/trusted_clock.i
 	@echo ... src/trusted_clock.s
