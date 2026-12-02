@@ -1,13 +1,18 @@
 #include "main_window.hpp"
+#include "journey.hpp"
 #include "auth.hpp"
 #include "screens/screens.hpp"
+#include <QCoreApplication>
 #include <QKeyEvent>
+#include <QMessageBox>
+#include <QTimer>
 
 MainWindow::MainWindow() {
     setWindowTitle("Nood");
     // Sign-in gate: no saved session means the app opens on the sign-in screen.
     if (!auth::signedIn()) history_ = {{Screen::SignIn, {}}};
     render();
+    QTimer::singleShot(0, this, [this] { maybePromptCompletion(); });
 }
 
 void MainWindow::open(Screen screen, const QString& key) {
@@ -31,6 +36,30 @@ void MainWindow::back() {
 void MainWindow::showAccessLost(bool lost) {
     accessLost_ = lost;
     render();
+}
+
+void MainWindow::maybePromptCompletion() {
+    if (completionPromptShownThisRun_ || journey::active()) return;
+    completionPromptShownThisRun_ = true;
+
+    QMessageBox prompt(QMessageBox::Information, "90-day journey complete",
+                       "You completed your 90-day journey.",
+                       QMessageBox::NoButton, this);
+    auto* end = prompt.addButton("End session", QMessageBox::RejectRole);
+    auto* continueJourney = prompt.addButton("Continue", QMessageBox::AcceptRole);
+    prompt.setDefaultButton(continueJourney);
+    prompt.exec();
+
+    if (prompt.clickedButton() == end) {
+        QCoreApplication::quit();
+    } else if (prompt.clickedButton() == continueJourney) {
+        if (!journey::startNextJourney()) {
+            QMessageBox::critical(this, "Could not save", "A new journey could not be started.");
+            return;
+        }
+        completionPromptShownThisRun_ = false;
+        if (history_.back().first == Screen::Home) start(Screen::Home);
+    }
 }
 
 // Esc goes back, F11 toggles full screen, F2 previews the "access lost" banner.

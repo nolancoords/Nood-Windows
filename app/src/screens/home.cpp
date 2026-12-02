@@ -43,10 +43,11 @@ QWidget* home(MainWindow& nav, bool accessLost) {
 
     auto* ring = new ui::Ring(200);
     auto* day = ui::text(journey::label(), "muted");
-    auto tick = [ring, day] {
+    auto tick = [ring, day, &nav] {
         day->setText(journey::label());
         const QDateTime now = QDateTime::currentDateTime();
         ring->set(now.toString("h:mm AP").section(' ', 0, 0), longDate(now.date()), journey::progress());
+        nav.maybePromptCompletion();
     };
     tick();
     auto* timer = new QTimer(ring);

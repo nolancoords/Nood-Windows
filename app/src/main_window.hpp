@@ -15,6 +15,7 @@ public:
     void start(Screen screen, const QString& key = {});
     void back();
     void showAccessLost(bool lost);
+    void maybePromptCompletion();
 
 protected:
     void keyPressEvent(QKeyEvent*) override;
@@ -24,4 +25,5 @@ private:
     void render();
     std::vector<std::pair<Screen, QString>> history_{{Screen::Setup, {}}};
     bool accessLost_ = false;
+    bool completionPromptShownThisRun_ = false;
 };

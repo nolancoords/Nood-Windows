@@ -24,6 +24,14 @@ inline void resetAfterFall(QSettings& settings) {
     settings.setValue("days_reset", true);
 }
 
+inline bool startNextJourney() {
+    QSettings settings("Nood", "Nood");
+    settings.setValue("start", QDateTime::currentSecsSinceEpoch());
+    settings.setValue("days_reset", true);
+    settings.sync();
+    return settings.status() == QSettings::NoError;
+}
+
 inline qint64 startedAt() {
     return QSettings("Nood", "Nood").value("start", QDateTime::currentSecsSinceEpoch()).toLongLong();
 }

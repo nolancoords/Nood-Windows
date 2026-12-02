@@ -428,6 +428,13 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qbitmap.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QString \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qstring.h \
+ C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\journey.hpp \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QDateTime \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qdatetime.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcalendar.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qlocale.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QSettings \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qsettings.h \
  C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\app\src\auth.hpp \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QObject \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qobject.h \
@@ -451,13 +458,18 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qtextdocument.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qurl.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QVBoxLayout \
- C:/Qt/6.10.2/mingw_64/include/QtGui/QKeyEvent \
- C:/Qt/6.10.2/mingw_64/include/QtGui/qevent.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QCoreApplication \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreevent.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qbasictimer.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qabstracteventdispatcher.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qeventloop.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qdeadlinetimer.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qnativeinterface.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication_platform.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/QKeyEvent \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qevent.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qeventpoint.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qvector2d.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qvectornd.h \
@@ -474,11 +486,13 @@ app/CMakeFiles/nood_ui.dir/src/main_window.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QSizeF \
  C:/Qt/6.10.2/mingw_64/include/QtGui/QTransform \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qtransform.h \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qnativeinterface.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qscreen_platform.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qguiapplication.h \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication.h \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication_platform.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qinputmethod.h \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qlocale.h \
- C:/Qt/6.10.2/mingw_64/include/QtGui/qguiapplication_platform.h
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qguiapplication_platform.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMessageBox \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmessagebox.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialog.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QTimer \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qtimer.h
