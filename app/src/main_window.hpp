@@ -4,7 +4,7 @@
 #include <utility>
 #include <vector>
 
-enum class Screen { SignIn, VerifyCode, Setup, Home, CheckIn, Library, Bible, BibleBook, BibleChapter, Prayers, PrayerText, PrayerRope, Widgets, Notes };
+enum class Screen { SignIn, VerifyCode, Setup, Home, CheckIn, Library, Bible, BibleBook, BibleChapter, Prayers, PrayerText, PrayerRope, Widgets, Notes, Mail, MailMessage };
 
 // Owns navigation. Each screen is built fresh when opened.
 class MainWindow : public QStackedWidget {
@@ -14,6 +14,8 @@ public:
     // Drops the whole back stack and shows `screen` (used after signing in or out).
     void start(Screen screen, const QString& key = {});
     void back();
+    // Rebuilds the current screen after the data behind it changed.
+    void refresh();
     void showAccessLost(bool lost);
     void maybePromptCompletion();
 

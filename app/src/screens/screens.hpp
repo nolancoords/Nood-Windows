@@ -21,6 +21,10 @@ QWidget* prayerText(MainWindow& nav, const QString& key);
 QWidget* prayerRope(MainWindow& nav);
 QWidget* widgetsPreview(MainWindow& nav);
 QWidget* notes(MainWindow& nav);
+QWidget* mailInbox(MainWindow& nav);
+QWidget* mailMessage(MainWindow& nav, const QString& key);
+// Drops the inbox held in memory (on disconnect and sign-out).
+void clearMailCache();
 
 // The back or close button at the top left of the window.
 inline void topBar(QHBoxLayout* bar, QVBoxLayout* body, MainWindow& nav, const QString& glyph, const QString& title = {}) {

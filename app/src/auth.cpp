@@ -1,4 +1,6 @@
 #include "auth.hpp"
+#include "mail/account_store.hpp"
+#include "screens/screens.hpp"
 #include <QByteArray>
 #include <QCoreApplication>
 #include <QFile>
@@ -167,6 +169,9 @@ void signOut() {
     if (!token.isEmpty())  // best effort: revoke on the server, then forget locally
         send("POST", "/auth/logout", {}, token, &net(), [](int, const QJsonObject&) {});
     clearToken();
+    // Signing out of Nood also removes the connected mailbox.
+    mail::forgetAccount();
+    screens::clearMailCache();
 }
 
 }  // namespace auth

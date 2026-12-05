@@ -33,6 +33,8 @@ void MainWindow::back() {
     render();
 }
 
+void MainWindow::refresh() { render(); }
+
 void MainWindow::showAccessLost(bool lost) {
     accessLost_ = lost;
     render();
@@ -86,6 +88,8 @@ QWidget* MainWindow::build(Screen screen, const QString& key) {
         case Screen::PrayerRope: return screens::prayerRope(*this);
         case Screen::Widgets:    return screens::widgetsPreview(*this);
         case Screen::Notes:      return screens::notes(*this);
+        case Screen::Mail:       return screens::mailInbox(*this);
+        case Screen::MailMessage: return screens::mailMessage(*this, key);
     }
     return new QWidget;
 }

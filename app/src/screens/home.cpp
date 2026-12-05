@@ -4,11 +4,9 @@
 #include <QHBoxLayout>
 #include <QLineEdit>
 #include <QLocale>
-#include <QDesktopServices>
 #include <QInputDialog>
 #include <QMessageBox>
 #include <QTimer>
-#include <QUrl>
 #include <QCoreApplication>
 
 namespace screens {
@@ -65,11 +63,7 @@ QWidget* home(MainWindow& nav, bool accessLost) {
         ui::row("Library", {}, [&nav] { nav.open(Screen::Library); }),
         ui::row("Prayer", {}, [&nav] { nav.open(Screen::PrayerRope); }),
         ui::row("Calendar"), ui::row("Maps"),
-        ui::row("Mail", {}, [screen] {
-            if (!QDesktopServices::openUrl(QUrl(QStringLiteral("mailto:"))))
-                QMessageBox::warning(screen, "Mail unavailable",
-                                     "Windows could not open the default email app.");
-        }),
+        ui::row("Mail", {}, [&nav] { nav.open(Screen::Mail); }),
         ui::row("Notes", {}, [&nav] { nav.open(Screen::Notes); })};
     for (auto* app : apps) body->addWidget(app);
 
