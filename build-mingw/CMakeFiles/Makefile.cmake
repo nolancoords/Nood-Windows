@@ -227,6 +227,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "CMakeFiles/4.4.0-rc1/CMakeRCCompiler.cmake"
   "CMakeFiles/4.4.0-rc1/CMakeSystem.cmake"
   "C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/core/CMakeLists.txt"
+  "C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/nood.env.example"
   "C:/Users/Nolan/Documents/nood-windows-starter/nood-windows/service/CMakeLists.txt"
   )
 
@@ -238,6 +239,7 @@ set(CMAKE_MAKEFILE_OUTPUTS
 
 # Byproducts of CMake generate step:
 set(CMAKE_MAKEFILE_PRODUCTS
+  "nood.env.example"
   ".qt/QtDeployTargets.cmake"
   "CMakeFiles/CMakeDirectoryInformation.cmake"
   "core/CMakeFiles/CMakeDirectoryInformation.cmake"
@@ -249,6 +251,8 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
+  "CMakeFiles/nood_launcher.dir/DependInfo.cmake"
+  "CMakeFiles/nood_update.dir/DependInfo.cmake"
   "core/CMakeFiles/nood_core.dir/DependInfo.cmake"
   "core/CMakeFiles/core_tests.dir/DependInfo.cmake"
   "service/CMakeFiles/nood_service.dir/DependInfo.cmake"

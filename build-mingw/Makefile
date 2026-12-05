@@ -94,6 +94,51 @@ rebuild_cache:
 rebuild_cache/fast: rebuild_cache
 .PHONY : rebuild_cache/fast
 
+# Special rule for the target list_install_components
+list_install_components:
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"Unspecified\""
+.PHONY : list_install_components
+
+# Special rule for the target list_install_components
+list_install_components/fast: list_install_components
+.PHONY : list_install_components/fast
+
+# Special rule for the target install
+install: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
+	"C:\Program Files\CMake\bin\cmake.exe" -P cmake_install.cmake
+.PHONY : install
+
+# Special rule for the target install
+install/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
+	"C:\Program Files\CMake\bin\cmake.exe" -P cmake_install.cmake
+.PHONY : install/fast
+
+# Special rule for the target install/local
+install/local: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
+	"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local
+
+# Special rule for the target install/local
+install/local/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
+	"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local/fast
+
+# Special rule for the target install/strip
+install/strip: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
+	"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
+.PHONY : install/strip
+
+# Special rule for the target install/strip
+install/strip/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
+	"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
+.PHONY : install/strip/fast
+
 # The main all target
 all: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\CMakeFiles C:\Users\Nolan\Documents\nood-windows-starter\nood-windows\build-mingw\\CMakeFiles\progress.marks
@@ -124,6 +169,32 @@ preinstall/fast:
 depend:
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 1
 .PHONY : depend
+
+#=============================================================================
+# Target rules for targets named nood_launcher
+
+# Build rule for target.
+nood_launcher: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 nood_launcher
+.PHONY : nood_launcher
+
+# fast build rule for target.
+nood_launcher/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\nood_launcher.dir\build.make CMakeFiles/nood_launcher.dir/build
+.PHONY : nood_launcher/fast
+
+#=============================================================================
+# Target rules for targets named nood_update
+
+# Build rule for target.
+nood_update: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 nood_update
+.PHONY : nood_update
+
+# fast build rule for target.
+nood_update/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\nood_update.dir\build.make CMakeFiles/nood_update.dir/build
+.PHONY : nood_update/fast
 
 #=============================================================================
 # Target rules for targets named nood_core
@@ -203,6 +274,62 @@ nood_app_other_files/fast:
 	$(MAKE) $(MAKESILENT) -f app\CMakeFiles\nood_app_other_files.dir\build.make app/CMakeFiles/nood_app_other_files.dir/build
 .PHONY : nood_app_other_files/fast
 
+nood.obj: nood.rc.obj
+.PHONY : nood.obj
+
+# target to build an object file
+nood.rc.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\nood_launcher.dir\build.make CMakeFiles/nood_launcher.dir/nood.rc.obj
+.PHONY : nood.rc.obj
+
+nood_launcher.obj: nood_launcher.cpp.obj
+.PHONY : nood_launcher.obj
+
+# target to build an object file
+nood_launcher.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\nood_launcher.dir\build.make CMakeFiles/nood_launcher.dir/nood_launcher.cpp.obj
+.PHONY : nood_launcher.cpp.obj
+
+nood_launcher.i: nood_launcher.cpp.i
+.PHONY : nood_launcher.i
+
+# target to preprocess a source file
+nood_launcher.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\nood_launcher.dir\build.make CMakeFiles/nood_launcher.dir/nood_launcher.cpp.i
+.PHONY : nood_launcher.cpp.i
+
+nood_launcher.s: nood_launcher.cpp.s
+.PHONY : nood_launcher.s
+
+# target to generate assembly for a file
+nood_launcher.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\nood_launcher.dir\build.make CMakeFiles/nood_launcher.dir/nood_launcher.cpp.s
+.PHONY : nood_launcher.cpp.s
+
+nood_update.obj: nood_update.cpp.obj
+.PHONY : nood_update.obj
+
+# target to build an object file
+nood_update.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\nood_update.dir\build.make CMakeFiles/nood_update.dir/nood_update.cpp.obj
+.PHONY : nood_update.cpp.obj
+
+nood_update.i: nood_update.cpp.i
+.PHONY : nood_update.i
+
+# target to preprocess a source file
+nood_update.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\nood_update.dir\build.make CMakeFiles/nood_update.dir/nood_update.cpp.i
+.PHONY : nood_update.cpp.i
+
+nood_update.s: nood_update.cpp.s
+.PHONY : nood_update.s
+
+# target to generate assembly for a file
+nood_update.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\nood_update.dir\build.make CMakeFiles/nood_update.dir/nood_update.cpp.s
+.PHONY : nood_update.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -210,14 +337,27 @@ help:
 	@echo ... clean
 	@echo ... depend
 	@echo ... edit_cache
+	@echo ... install
+	@echo ... install/local
+	@echo ... install/strip
+	@echo ... list_install_components
 	@echo ... rebuild_cache
 	@echo ... test
 	@echo ... nood_app_other_files
 	@echo ... core_tests
 	@echo ... nood_app
 	@echo ... nood_core
+	@echo ... nood_launcher
 	@echo ... nood_service
 	@echo ... nood_ui
+	@echo ... nood_update
+	@echo ... nood.obj
+	@echo ... nood_launcher.obj
+	@echo ... nood_launcher.i
+	@echo ... nood_launcher.s
+	@echo ... nood_update.obj
+	@echo ... nood_update.i
+	@echo ... nood_update.s
 .PHONY : help
 
 
